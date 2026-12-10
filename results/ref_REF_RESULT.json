@@ -1,0 +1,361 @@
+{
+  "code": "d15fb5d6fed4e0d4cccb111b0d4f33a9a95eb0f9a2c15eaf0880a85f0847c8fb",
+  "rules_sha256": "bcac98ce837b9be34c31da521242e86775201c9c63414565edb79f1cdcb59824",
+  "inputs": {
+    "real_result.json": "d43bcf5cfe52126356380e841a7e588056b4cc701e4b462bfa2293255e37133e",
+    "tail_real_tail_result.json": "953d8f167d1d873dcca269b125d4ed8cf415552ef5eb4bdc9410d8e58fcb238d",
+    "c25_real_result.json": "7a7354984e9eb2ae149a5bead58ee316d6b17f61093814c364573d8c115b2113",
+    "c25t_real_result.json": "c60c97790f4ad5111eb2c819be7c60f27777c9b4d098245097067c3c4cc30392",
+    "rows.npz": "7b30e0cec3d9085f6808b2fcd3886cb588bb430c76313d1ac10142d9a6082ad4"
+  },
+  "parts": {
+    "A": {
+      "grids": {
+        "G0": {
+          "nodes_requested": [
+            23,
+            61,
+            45
+          ],
+          "radius": 4.5,
+          "nodes_kept": 30351
+        },
+        "G1": {
+          "nodes_requested": [
+            45,
+            61,
+            45
+          ],
+          "radius": 4.5,
+          "nodes_kept": 60705
+        },
+        "G2": {
+          "nodes_requested": [
+            45,
+            121,
+            89
+          ],
+          "radius": 4.5,
+          "nodes_kept": 243157
+        },
+        "G3": {
+          "nodes_requested": [
+            23,
+            61,
+            45
+          ],
+          "radius": 5.5,
+          "nodes_kept": 49587
+        }
+      },
+      "A1": {
+        "G0": {
+          "primary": {
+            "loss": 1697.768507603152,
+            "max_rel_event": 8.881784197001248e-16
+          },
+          "modelT": {
+            "loss": 1683.1547763072158,
+            "max_rel_event": 8.881784197001248e-16
+          },
+          "c25t": {
+            "loss": 1755.5500310474895,
+            "max_rel_event": 0.0
+          }
+        },
+        "G1": {
+          "primary": {
+            "loss": 1697.7630618120018,
+            "max_rel_event": 0.0012340242804836175
+          },
+          "modelT": {
+            "loss": 1683.139159275973,
+            "max_rel_event": 0.010910182085018916
+          },
+          "c25t": {
+            "loss": 1758.7958584188395,
+            "max_rel_event": 0.3189276130531263
+          }
+        },
+        "G2": {
+          "primary": {
+            "loss": 1697.7666302884193,
+            "max_rel_event": 0.0012342533064119763
+          },
+          "modelT": {
+            "loss": 1683.139028467006,
+            "max_rel_event": 0.0108533990904626
+          },
+          "c25t": {
+            "not_run": "exceeds GPU memory for this model's row count"
+          }
+        },
+        "G3": {
+          "primary": {
+            "loss": 1697.7779965843679,
+            "max_rel_event": 0.010267213150065976
+          },
+          "modelT": {
+            "loss": 1683.1710245028764,
+            "max_rel_event": 0.004687523294587023
+          },
+          "c25t": {
+            "loss": 1755.5463235930733,
+            "max_rel_event": 0.03345567307582537
+          }
+        }
+      },
+      "A2": {
+        "G1": {
+          "best": {
+            "shift": -0.5,
+            "loss": 1697.7629333336372,
+            "s1": 0.04183654748340131,
+            "se_s1": 0.0285529211714312,
+            "converged": true,
+            "seconds": 32.98062992095947
+          },
+          "starts": [
+            {
+              "shift": -1.0,
+              "loss": 1697.7629333337547,
+              "s1": 0.04183654935438258,
+              "se_s1": 0.028552920912458857,
+              "converged": true,
+              "seconds": 33.074756383895874
+            },
+            {
+              "shift": -0.5,
+              "loss": 1697.7629333336372,
+              "s1": 0.04183654748340131,
+              "se_s1": 0.0285529211714312,
+              "converged": true,
+              "seconds": 32.98062992095947
+            },
+            {
+              "shift": 0.0,
+              "loss": 1697.7629333337577,
+              "s1": 0.04183654954244595,
+              "se_s1": 0.02855292091701024,
+              "converged": true,
+              "seconds": 33.430867433547974
+            },
+            {
+              "shift": 0.5,
+              "loss": 1697.7629333337807,
+              "s1": 0.0418365494336226,
+              "se_s1": 0.028552920889566392,
+              "converged": true,
+              "seconds": 33.667319536209106
+            },
+            {
+              "shift": 1.0,
+              "loss": 1697.762933333745,
+              "s1": 0.041836549633729694,
+              "se_s1": 0.02855292088883929,
+              "converged": true,
+              "seconds": 33.826207876205444
+            }
+          ],
+          "delta_s1_vs_frozen": 8.540281750099576e-05
+        },
+        "G2": {
+          "not_run": "refit skipped: 243157 nodes x 1015 rows exceeds GPU memory for the two-stage fit; part A1 reports this grid's likelihood at the stored theta instead"
+        }
+      },
+      "A3": {},
+      "reading": "(A-i) the frozen grid resolves the integral at the real noise",
+      "worst_delta_s1": 8.540281750099576e-05
+    },
+    "b03": {
+      "sigma_L": 0.3,
+      "attempted": 100,
+      "errors": 0,
+      "row_files": [
+        "rows_b03_d0d8ed4dc000.jsonl"
+      ],
+      "complete": true,
+      "valid": 100,
+      "valid_share": 1.0,
+      "declaration_rate": 0.1,
+      "wilson95": [
+        0.05522854161313613,
+        0.1743673043676654
+      ],
+      "s1_quantiles": [
+        -0.03098391729487267,
+        0.027494254441001002,
+        0.08470347073188829
+      ],
+      "ratio_quantiles": [
+        0.9343276709134216,
+        1.0621328178449025,
+        1.2040661845745517
+      ],
+      "median_s1": 0.027494254441001002,
+      "median_bias": 0.027494254441001002,
+      "sd_s1": 0.03051529831134144,
+      "median_se": 0.029345020738935322,
+      "k_factor": 1.039879936798047,
+      "coverage": {
+        "nominal": 0.9,
+        "k_widened": 0.91,
+        "bias_shifted": 0.92
+      },
+      "median_limit_gap_by_craft": [
+        -0.33190308073055474,
+        -0.3818325461375347,
+        -0.24108435146359253
+      ],
+      "reading": "random limits of sd 0.3 do not inflate the size (0.10 at or below 0.10)"
+    },
+    "b06": {
+      "sigma_L": 0.6,
+      "attempted": 100,
+      "errors": 0,
+      "row_files": [
+        "rows_b06_999ed9faa835.jsonl"
+      ],
+      "complete": true,
+      "valid": 100,
+      "valid_share": 1.0,
+      "declaration_rate": 0.36,
+      "wilson95": [
+        0.2727107459049014,
+        0.45764780018837914
+      ],
+      "s1_quantiles": [
+        -0.013070584135904124,
+        0.04743295104282773,
+        0.11253664086551206
+      ],
+      "ratio_quantiles": [
+        0.9717584286081268,
+        1.1095941651694243,
+        1.2798397875055367
+      ],
+      "median_s1": 0.04743295104282773,
+      "median_bias": 0.04743295104282773,
+      "sd_s1": 0.03496330006962482,
+      "median_se": 0.03022724430863348,
+      "k_factor": 1.156681691279368,
+      "coverage": {
+        "nominal": 0.64,
+        "k_widened": 0.72,
+        "bias_shifted": 0.91
+      },
+      "median_limit_gap_by_craft": [
+        -0.8526302918409603,
+        -0.8936836735593152,
+        -0.6603565905399025
+      ],
+      "reading": "random limits of sd 0.6 inflate the size to 0.36, above the registered 0.10"
+    },
+    "d": {
+      "attempted": 200,
+      "errors": 0,
+      "row_files": [
+        "rows_d_d15fb5d6fed4.jsonl"
+      ],
+      "complete": true,
+      "eruptions": 312,
+      "gap_early": 2.1468546278662104,
+      "s1_early": 0.01870924635564491,
+      "se_early": 0.029252932747185788,
+      "valid": 200,
+      "valid_share": 1.0,
+      "declaration_rate": 0.615,
+      "wilson95": [
+        0.5459973878179245,
+        0.6796680308208618
+      ],
+      "s1_quantiles": [
+        0.008836732005097023,
+        0.06362286636179094,
+        0.11568807692905199
+      ],
+      "ratio_quantiles": [
+        1.0191522825420287,
+        1.1463569560884588,
+        1.2819295813316103
+      ],
+      "median_s1": 0.06362286636179094,
+      "median_bias": 0.06362286636179094,
+      "sd_s1": 0.027642940748023075,
+      "median_se": 0.02879964511128747,
+      "k_factor": 1.0,
+      "coverage": {
+        "nominal": 0.385,
+        "k_widened": 0.385,
+        "bias_shifted": 0.945
+      },
+      "size_label": "over-sized",
+      "bias_label": "biased (+)",
+      "early_companion": {
+        "ratio": 0.9080798052810023,
+        "interval": [
+          0.8029084919127816,
+          1.0270272902391457
+        ]
+      }
+    },
+    "C": {
+      "inputs": {
+        "real_result.json": "d43bcf5cfe52126356380e841a7e588056b4cc701e4b462bfa2293255e37133e",
+        "tail_real_tail_result.json": "953d8f167d1d873dcca269b125d4ed8cf415552ef5eb4bdc9410d8e58fcb238d",
+        "c25_real_result.json": "7a7354984e9eb2ae149a5bead58ee316d6b17f61093814c364573d8c115b2113",
+        "c25t_real_result.json": "c60c97790f4ad5111eb2c819be7c60f27777c9b4d098245097067c3c4cc30392",
+        "rows.npz": "7b30e0cec3d9085f6808b2fcd3886cb588bb430c76313d1ac10142d9a6082ad4"
+      },
+      "fits": {
+        "C25_x2": {
+          "raise_ln": 0.6931471805599453,
+          "s1_late": 0.15650490903014042,
+          "se": 0.06879676070393306,
+          "z": 2.2748877625744544,
+          "ratio_late": 1.4092515679528852,
+          "loss": 1767.255738196785,
+          "shift": 0.0,
+          "valid": true,
+          "declared_at_registered_c": true,
+          "raised_limits_above_a_detection": 2,
+          "non_detections_raised": 20
+        },
+        "C25_x3": {
+          "raise_ln": 1.0986122886681098,
+          "s1_late": 0.15543783491262284,
+          "se": 0.07274512829466788,
+          "z": 2.1367456289717786,
+          "ratio_late": 1.4059591432740706,
+          "loss": 1766.1675581823058,
+          "shift": -1.0,
+          "valid": true,
+          "declared_at_registered_c": true,
+          "raised_limits_above_a_detection": 3,
+          "non_detections_raised": 20
+        },
+        "C25T_x2": {
+          "raise_ln": 0.6931471805599453,
+          "s1_late": -0.04288336640534045,
+          "se": 0.09940490931297744,
+          "z": -0.43140089057696035,
+          "core_ratio_late": 0.9102824535088568,
+          "loss": 1752.8214933451288,
+          "shift": -1.0,
+          "valid": true
+        },
+        "C25T_x3": {
+          "raise_ln": 1.0986122886681098,
+          "s1_late": -0.06657477363724222,
+          "se": 0.09969943548813374,
+          "z": -0.6677547702380519,
+          "core_ratio_late": 0.8642165510329732,
+          "loss": 1752.9140077964676,
+          "shift": 1.0,
+          "valid": true
+        }
+      },
+      "reading": "the declared widening of 2018-2023 does not rest on the level at which the added non-detections are censored"
+    }
+  }
+}

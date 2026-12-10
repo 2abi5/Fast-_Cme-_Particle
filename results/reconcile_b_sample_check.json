@@ -1,0 +1,32 @@
+{
+  "note": "report only, NOT pre-set; seed 21000, same draws as the counted run",
+  "all_three_observed": 49,
+  "all_three_sim_median": 42.0,
+  "all_three_sim_95": [
+    32.0,
+    53.0
+  ],
+  "share_ge_observed": 0.1095,
+  "median_width_observed": 38.14,
+  "median_width_sim_median": 41.82731595417117,
+  "median_width_sim_95": [
+    37.42408142277962,
+    48.05245926718719
+  ],
+  "share_le_observed": 0.0535,
+  "all_three_by_third_real": [
+    6,
+    12,
+    31
+  ],
+  "all_three_by_third_sim_mean": [
+    6.51,
+    12.8365,
+    22.7825
+  ],
+  "fast_third_sim_95": [
+    16.0,
+    30.0
+  ],
+  "fast_third_share_ge_31": 0.014
+}

@@ -1,0 +1,315 @@
+{
+  "source": "rows_simextra_8000_7068da761826.jsonl",
+  "report": {
+    "X_N10": {
+      "data sets": 50,
+      "analyses": {
+        "primary": {
+          "declared": 0.04,
+          "declared positive": 0.0,
+          "median s1": -0.0077440249329583846,
+          "sd s1": 0.02119723081189426,
+          "median se": 0.02594009331660394,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R1": {
+          "declared": 0.04,
+          "declared positive": 0.0,
+          "median s1": -0.012050735498115478,
+          "sd s1": 0.02144667594509056,
+          "median se": 0.025554535843661297,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R2": {
+          "declared": 0.14,
+          "declared positive": 0.0,
+          "median s1": -0.018364058608489525,
+          "sd s1": 0.02299548575261508,
+          "median se": 0.026001368822673416,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R3": {
+          "declared": 0.04,
+          "declared positive": 0.0,
+          "median s1": -0.008843034909862667,
+          "sd s1": 0.02175857834260214,
+          "median se": 0.026142761074417376,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without L1": {
+          "declared": 0.1,
+          "declared positive": 0.0,
+          "median s1": -0.006149003977364272,
+          "sd s1": 0.03383151950500277,
+          "median se": 0.038378834338482534,
+          "not interpretable": 6,
+          "bounds": {
+            "log_tau_within (low)": 6
+          },
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without STEREO-A": {
+          "declared": 0.2,
+          "declared positive": 0.1,
+          "median s1": -0.00337077956443282,
+          "sd s1": 0.03867218796234218,
+          "median se": 0.04051989777944387,
+          "not interpretable": 13,
+          "bounds": {
+            "log_tau_within (low)": 13
+          },
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without STEREO-B": {
+          "declared": 0.02,
+          "declared positive": 0.0,
+          "median s1": -0.011390820111612809,
+          "sd s1": 0.029943914513815773,
+          "median se": 0.0314694813028059,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        }
+      },
+      "verdicts": {
+        "R1-R3 counted": {
+          "not declared": 48,
+          "holds, negative": 2
+        },
+        "R1-R4 counted": {
+          "not declared": 48,
+          "check not interpretable": 2
+        }
+      },
+      "primary, best of five against the single default start": {
+        "data sets where s1 moved by more than 0.001": 0,
+        "largest move in s1": 1.9632903399888213e-07,
+        "largest loss improvement": 1.6260855772998184e-08
+      },
+      "fit check, mean observed minus predicted detection share": {
+        "speed third slow": -0.010618514900904033,
+        "speed third middle": -0.02660676456356781,
+        "speed third fast": -0.025794491447874775,
+        "degrees from footpoint 0-45": -0.0031057383786320305,
+        "degrees from footpoint 45-90": -0.010309648673787843,
+        "degrees from footpoint 90-135": -0.0353352190916832,
+        "degrees from footpoint 135-180": -0.046534708380298245
+      }
+    },
+    "X_N11": {
+      "data sets": 50,
+      "analyses": {
+        "primary": {
+          "declared": 0.08,
+          "declared positive": 0.02,
+          "median s1": -0.0009456584810580175,
+          "sd s1": 0.02356722984902206,
+          "median se": 0.02545124236855506,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R1": {
+          "declared": 0.1,
+          "declared positive": 0.02,
+          "median s1": -0.001985484727084095,
+          "sd s1": 0.023598710230547496,
+          "median se": 0.02489141271039126,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R2": {
+          "declared": 0.1,
+          "declared positive": 0.0,
+          "median s1": -0.012492572319672223,
+          "sd s1": 0.02335615334695596,
+          "median se": 0.02600520180249386,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R3": {
+          "declared": 0.06,
+          "declared positive": 0.0,
+          "median s1": -0.0015244686639231577,
+          "sd s1": 0.02162447900473358,
+          "median se": 0.025422825983462002,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without L1": {
+          "declared": 0.14,
+          "declared positive": 0.06,
+          "median s1": -0.0029544560401894683,
+          "sd s1": 0.04369071373409256,
+          "median se": 0.03977415892703179,
+          "not interpretable": 2,
+          "bounds": {
+            "log_tau_within (low)": 2
+          },
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without STEREO-A": {
+          "declared": 0.12,
+          "declared positive": 0.0,
+          "median s1": -0.009892228335556913,
+          "sd s1": 0.043744153828718074,
+          "median se": 0.03888899879590978,
+          "not interpretable": 1,
+          "bounds": {
+            "log_tau_within (low)": 1
+          },
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without STEREO-B": {
+          "declared": 0.06,
+          "declared positive": 0.0,
+          "median s1": -0.011987264893686221,
+          "sd s1": 0.02919099285793164,
+          "median se": 0.032132077496346195,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        }
+      },
+      "verdicts": {
+        "R1-R3 counted": {
+          "not declared": 46,
+          "check disagrees": 2,
+          "holds, negative": 2
+        },
+        "R1-R4 counted": {
+          "not declared": 46,
+          "check disagrees": 4
+        }
+      },
+      "primary, best of five against the single default start": {
+        "data sets where s1 moved by more than 0.001": 0,
+        "largest move in s1": 1.7468267221845864e-05,
+        "largest loss improvement": 5.567861990130041e-06
+      },
+      "fit check, mean observed minus predicted detection share": {
+        "speed third slow": -0.008030884042644317,
+        "speed third middle": -0.00890104693649587,
+        "speed third fast": -0.015338029885358257,
+        "degrees from footpoint 0-45": 0.00010949213904045684,
+        "degrees from footpoint 45-90": 0.0020004467986223596,
+        "degrees from footpoint 90-135": -0.014293357406217972,
+        "degrees from footpoint 135-180": -0.040207238211292955
+      }
+    },
+    "X_P4": {
+      "data sets": 50,
+      "analyses": {
+        "primary": {
+          "declared": 1.0,
+          "declared positive": 1.0,
+          "median s1": 0.18479704847421619,
+          "sd s1": 0.02854902824761264,
+          "median se": 0.027505512410806537,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R1": {
+          "declared": 1.0,
+          "declared positive": 1.0,
+          "median s1": 0.179223624829754,
+          "sd s1": 0.028754847137735733,
+          "median se": 0.027195952079429903,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R2": {
+          "declared": 1.0,
+          "declared positive": 1.0,
+          "median s1": 0.170953701962824,
+          "sd s1": 0.027622171460034223,
+          "median se": 0.028338362008351832,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R3": {
+          "declared": 1.0,
+          "declared positive": 1.0,
+          "median s1": 0.1848977806691668,
+          "sd s1": 0.0292012847013483,
+          "median se": 0.027576926138811575,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without L1": {
+          "declared": 1.0,
+          "declared positive": 1.0,
+          "median s1": 0.20249080570603517,
+          "sd s1": 0.041432498526032785,
+          "median se": 0.04326655270965095,
+          "not interpretable": 3,
+          "bounds": {
+            "log_tau_within (low)": 2
+          },
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without STEREO-A": {
+          "declared": 0.98,
+          "declared positive": 0.98,
+          "median s1": 0.18585587610218796,
+          "sd s1": 0.0452399711998603,
+          "median se": 0.04117252686808513,
+          "not interpretable": 8,
+          "bounds": {
+            "log_tau_within (low)": 8
+          },
+          "share on its upper bound (harmless)": 0
+        },
+        "R4 without STEREO-B": {
+          "declared": 1.0,
+          "declared positive": 1.0,
+          "median s1": 0.1964896826774954,
+          "sd s1": 0.03731868376204689,
+          "median se": 0.03492527268511661,
+          "not interpretable": 0,
+          "bounds": {},
+          "share on its upper bound (harmless)": 0
+        }
+      },
+      "verdicts": {
+        "R1-R3 counted": {
+          "holds, positive": 50
+        },
+        "R1-R4 counted": {
+          "holds, positive": 39,
+          "check not interpretable": 10,
+          "check disagrees": 1
+        }
+      },
+      "primary, best of five against the single default start": {
+        "data sets where s1 moved by more than 0.001": 0,
+        "largest move in s1": 0.00010622236893093051,
+        "largest loss improvement": 5.97436148837005e-05
+      },
+      "fit check, mean observed minus predicted detection share": {
+        "speed third slow": -0.0030735809377326075,
+        "speed third middle": -0.025224433891206363,
+        "speed third fast": -0.02710628982279627,
+        "degrees from footpoint 0-45": -0.00015930576676723707,
+        "degrees from footpoint 45-90": -0.006977530504978597,
+        "degrees from footpoint 90-135": -0.033021534299230944,
+        "degrees from footpoint 135-180": -0.04479571745158851
+      }
+    }
+  }
+}

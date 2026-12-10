@@ -1,0 +1,646 @@
+[
+ {
+  "file": "donki_2009-01-01_2009-03-01.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-01-01&endDate=2009-03-01&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:00Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2009-03-02_2009-04-30.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-03-02&endDate=2009-04-30&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:02Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2009-05-01_2009-06-29.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-05-01&endDate=2009-06-29&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:04Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2009-06-30_2009-08-28.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-06-30&endDate=2009-08-28&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:06Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2009-08-29_2009-10-27.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-08-29&endDate=2009-10-27&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:08Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2009-10-28_2009-12-26.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-10-28&endDate=2009-12-26&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:09Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2009-12-27_2010-02-24.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2009-12-27&endDate=2010-02-24&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:11Z",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "records": 0
+ },
+ {
+  "file": "donki_2010-02-25_2010-04-25.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2010-02-25&endDate=2010-04-25&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:13Z",
+  "sha256": "177d47a552bc02833c7be4339243ce041f4615858bd52230d27937cfaa24a17c",
+  "records": 2
+ },
+ {
+  "file": "donki_2010-04-26_2010-06-24.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2010-04-26&endDate=2010-06-24&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:15Z",
+  "sha256": "40d8a5ee6e1e609c5ca61a136479d3803530e02f28b126909df4739ebeb8c50c",
+  "records": 2
+ },
+ {
+  "file": "donki_2010-06-25_2010-08-23.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2010-06-25&endDate=2010-08-23&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:17Z",
+  "sha256": "7eb16ed2f4ea60afd18e9c44d10317934693aa20ef69c090a9526958a442acdb",
+  "records": 19
+ },
+ {
+  "file": "donki_2010-08-24_2010-10-22.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2010-08-24&endDate=2010-10-22&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:18Z",
+  "sha256": "245e4400b041928d28627c55dd21e1c7a260c8531a5db2cdd1198f74cced0aa7",
+  "records": 13
+ },
+ {
+  "file": "donki_2010-10-23_2010-12-21.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2010-10-23&endDate=2010-12-21&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:20Z",
+  "sha256": "13756e580fb072f41fdc6e417e324d11e51152a6e3fbb1021be167fd32fb04d4",
+  "records": 13
+ },
+ {
+  "file": "donki_2010-12-22_2011-02-19.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2010-12-22&endDate=2011-02-19&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:22Z",
+  "sha256": "a315eda930095a88498b2a60d33262fe19361dcd559474394de8549d107d83cc",
+  "records": 14
+ },
+ {
+  "file": "donki_2011-02-20_2011-04-20.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2011-02-20&endDate=2011-04-20&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:24Z",
+  "sha256": "9129bea686d242c7dd54024a3fe56bbcb99f96a7fa7f996de3d0fafdc3ee7fd5",
+  "records": 30
+ },
+ {
+  "file": "donki_2011-04-21_2011-06-19.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2011-04-21&endDate=2011-06-19&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:26Z",
+  "sha256": "4a3be9c94e03986a03deb42798a7ca995079bc7823503a099abd0ab2034f2852",
+  "records": 30
+ },
+ {
+  "file": "donki_2011-06-20_2011-08-18.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2011-06-20&endDate=2011-08-18&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:27Z",
+  "sha256": "e722788beee33949c32465f038422a42f11cbf355e5c3d7cb2f0cc5dfd121e54",
+  "records": 32
+ },
+ {
+  "file": "donki_2011-08-19_2011-10-17.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2011-08-19&endDate=2011-10-17&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:29Z",
+  "sha256": "31939b74fca374919def192d6d0e3cde1eb3a55ad1edf994ed0e9e343748304d",
+  "records": 64
+ },
+ {
+  "file": "donki_2011-10-18_2011-12-16.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2011-10-18&endDate=2011-12-16&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:31Z",
+  "sha256": "d07ce9001ec0da883abd564137d9fe64ed2a80c15fa2b0a4f20be46e31db212c",
+  "records": 76
+ },
+ {
+  "file": "donki_2011-12-17_2012-02-14.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2011-12-17&endDate=2012-02-14&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:33Z",
+  "sha256": "f7eac999c3a30a47bfd13fe587ae45310dad605a05bffea714b693a08cbd0d6d",
+  "records": 68
+ },
+ {
+  "file": "donki_2012-02-15_2012-04-14.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2012-02-15&endDate=2012-04-14&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:35Z",
+  "sha256": "51089bde4e6666bfabc0b4c2f4960f1838c0932adbd2ec8cb509f6ce42ce31e8",
+  "records": 81
+ },
+ {
+  "file": "donki_2012-04-15_2012-06-13.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2012-04-15&endDate=2012-06-13&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:37Z",
+  "sha256": "8bf5c7905251449b11ecad89e61344163d61587f79ffba07871ae387e0d836a8",
+  "records": 86
+ },
+ {
+  "file": "donki_2012-06-14_2012-08-12.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2012-06-14&endDate=2012-08-12&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:39Z",
+  "sha256": "1a0f199e7fbe6bfb667b47fcb3c3d5a0a53fbd05106fda30ce9672cf696abdcd",
+  "records": 85
+ },
+ {
+  "file": "donki_2012-08-13_2012-10-11.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2012-08-13&endDate=2012-10-11&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:41Z",
+  "sha256": "50953e18435ad68131da267f7133bb878f5ea3c325f01bce01e35bf3bfba6b14",
+  "records": 63
+ },
+ {
+  "file": "donki_2012-10-12_2012-12-10.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2012-10-12&endDate=2012-12-10&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:42Z",
+  "sha256": "e2c791e694e96c51ba7ae3e3b30c02c2ebe2aabdc4a6ce5917aef3ce359ddccc",
+  "records": 70
+ },
+ {
+  "file": "donki_2012-12-11_2013-02-08.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2012-12-11&endDate=2013-02-08&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:44Z",
+  "sha256": "dc3d92ba56d0522f5338c077aa1a26e3ab14c70e0ca4f2e556e928cdcf7fede5",
+  "records": 43
+ },
+ {
+  "file": "donki_2013-02-09_2013-04-09.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2013-02-09&endDate=2013-04-09&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:46Z",
+  "sha256": "6c41cb7bb4ee7dad3c45f921c3903bc0c5044b93d2408a0ed3076b30dc379fff",
+  "records": 39
+ },
+ {
+  "file": "donki_2013-04-10_2013-06-08.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2013-04-10&endDate=2013-06-08&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:48Z",
+  "sha256": "2eca0978533c13cd73eb75ba16a38e43ca8ba89c14240c13283edbcbc78b228f",
+  "records": 59
+ },
+ {
+  "file": "donki_2013-06-09_2013-08-07.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2013-06-09&endDate=2013-08-07&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:50Z",
+  "sha256": "03391de456c0c430116f19f46d3c044585e9df5387edfee1a2fef201cd2bc04a",
+  "records": 67
+ },
+ {
+  "file": "donki_2013-08-08_2013-10-06.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2013-08-08&endDate=2013-10-06&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:52Z",
+  "sha256": "7ea32e61e2554661e50dade8a8ac87bbbd5a52861cf1302346733d19c51815f4",
+  "records": 74
+ },
+ {
+  "file": "donki_2013-10-07_2013-12-05.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2013-10-07&endDate=2013-12-05&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:54Z",
+  "sha256": "22a1995c378a6e2724743c69e6cb2bfb7d03ba082c8031cd5d3e9daa9237fad7",
+  "records": 108
+ },
+ {
+  "file": "donki_2013-12-06_2014-02-03.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2013-12-06&endDate=2014-02-03&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:56Z",
+  "sha256": "c694a20b7a692d74df223b6b0d8610a9188c7b0e3d661fd34011012a409e683a",
+  "records": 132
+ },
+ {
+  "file": "donki_2014-02-04_2014-04-04.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2014-02-04&endDate=2014-04-04&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:57:58Z",
+  "sha256": "b0f39ee9672fce996c3df12448674fa9619b50b8692257b0cf61866fbf2cf002",
+  "records": 168
+ },
+ {
+  "file": "donki_2014-04-05_2014-06-03.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2014-04-05&endDate=2014-06-03&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:00Z",
+  "sha256": "982d17eea9277d4832065b57252b673346e1cec5771a7a5173ca771fd08c9a26",
+  "records": 163
+ },
+ {
+  "file": "donki_2014-06-04_2014-08-02.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2014-06-04&endDate=2014-08-02&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:01Z",
+  "sha256": "dd5bbd83c8f65ec06d1d4af16bda77486843d1ad94c9764ed685060bb18b884d",
+  "records": 122
+ },
+ {
+  "file": "donki_2014-08-03_2014-10-01.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2014-08-03&endDate=2014-10-01&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:04Z",
+  "sha256": "a985d0f9beea1dad5f80ce647231c37235f1e5d985d617deb15df056222c58b8",
+  "records": 123
+ },
+ {
+  "file": "donki_2014-10-02_2014-11-30.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2014-10-02&endDate=2014-11-30&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:06Z",
+  "sha256": "339f2f5371f7a5cd204cdb059bb50de0160038f91e0cb34affa93fed30b7d24c",
+  "records": 110
+ },
+ {
+  "file": "donki_2014-12-01_2015-01-29.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2014-12-01&endDate=2015-01-29&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:07Z",
+  "sha256": "46c5f1fa9209abc4639cf44efbd5bd962220d6ca0be814376f6d7dd99a82ff0e",
+  "records": 94
+ },
+ {
+  "file": "donki_2015-01-30_2015-03-30.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2015-01-30&endDate=2015-03-30&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:09Z",
+  "sha256": "1e5382ff4332f7ac0ae7491462e5fc7e664239b7e19549058985f96ffce1ff3f",
+  "records": 123
+ },
+ {
+  "file": "donki_2015-03-31_2015-05-29.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2015-03-31&endDate=2015-05-29&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:11Z",
+  "sha256": "4982f621452df38b2eb97dbb11043a679e8a2ce1e0fae1702970cf21019f8993",
+  "records": 114
+ },
+ {
+  "file": "donki_2015-05-30_2015-07-28.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2015-05-30&endDate=2015-07-28&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:13Z",
+  "sha256": "e94280f79e0e3fa182cd4fe3c746888c0f9308f58ff279402ed8b4f7f4792c32",
+  "records": 103
+ },
+ {
+  "file": "donki_2015-07-29_2015-09-26.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2015-07-29&endDate=2015-09-26&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:15Z",
+  "sha256": "dbf6081af0300d485ce6cee785134e5783dbcb0f09973975e06d676a1d8d07a1",
+  "records": 91
+ },
+ {
+  "file": "donki_2015-09-27_2015-11-25.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2015-09-27&endDate=2015-11-25&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:17Z",
+  "sha256": "f4442336293adc39b07a77306c22ee7611a3857786e362359d0ac964f63eb1e7",
+  "records": 84
+ },
+ {
+  "file": "donki_2015-11-26_2016-01-24.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2015-11-26&endDate=2016-01-24&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:19Z",
+  "sha256": "348b6b6b13d02cc0073be13b6103d341903154f5a517b356e7bd544e5a11e31a",
+  "records": 89
+ },
+ {
+  "file": "donki_2016-01-25_2016-03-24.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2016-01-25&endDate=2016-03-24&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:21Z",
+  "sha256": "613fb95d6c28c277778b647e1d04b3ac5c15e01105ec0241a98bbbde00da62c2",
+  "records": 75
+ },
+ {
+  "file": "donki_2016-03-25_2016-05-23.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2016-03-25&endDate=2016-05-23&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:23Z",
+  "sha256": "c709ff431b186121b20fcf7ad5be14f41e77ebb4b474a42244bdb3c28b936538",
+  "records": 73
+ },
+ {
+  "file": "donki_2016-05-24_2016-07-22.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2016-05-24&endDate=2016-07-22&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:25Z",
+  "sha256": "6ae9dc7fe719c39fcda4c2c7a06b175a5774238b6274b8cddecc5e43da9e2f5e",
+  "records": 69
+ },
+ {
+  "file": "donki_2016-07-23_2016-09-20.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2016-07-23&endDate=2016-09-20&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:27Z",
+  "sha256": "66c25fef2a95b25b1b589a3ac7b171d8f32aee10e7d508c671048361344c3539",
+  "records": 51
+ },
+ {
+  "file": "donki_2016-09-21_2016-11-19.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2016-09-21&endDate=2016-11-19&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:28Z",
+  "sha256": "791196668f544c3d441d9467463ed52288313a37153fc02cc9434eee320a3b76",
+  "records": 72
+ },
+ {
+  "file": "donki_2016-11-20_2017-01-18.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2016-11-20&endDate=2017-01-18&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:30Z",
+  "sha256": "c98b7d6a94eb0892d4710ebbd93b643e7e4fdc0e5498eb4d0f03d4fecac4ea8d",
+  "records": 39
+ },
+ {
+  "file": "donki_2017-01-19_2017-03-19.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2017-01-19&endDate=2017-03-19&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:32Z",
+  "sha256": "fc6d3d644429391cf5f9c96f177b7c5be7f4a5d0408e45ee31e97073773e53f4",
+  "records": 37
+ },
+ {
+  "file": "donki_2017-03-20_2017-05-18.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2017-03-20&endDate=2017-05-18&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:34Z",
+  "sha256": "7ffdcf412af85d82d8e0bd90f416cfe8caf4f59f9ad6f251e2faa6b8b383f37d",
+  "records": 62
+ },
+ {
+  "file": "donki_2017-05-19_2017-07-17.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2017-05-19&endDate=2017-07-17&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:36Z",
+  "sha256": "1c09d411c0ffd280f4e520681dfe098e8c29cc041b66bb1617a724f191720060",
+  "records": 46
+ },
+ {
+  "file": "donki_2017-07-18_2017-09-15.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2017-07-18&endDate=2017-09-15&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:38Z",
+  "sha256": "41065ac39d604c925808291859aaa232dc1149010ac647e95d8bfefbbeabebef",
+  "records": 51
+ },
+ {
+  "file": "donki_2017-09-16_2017-11-14.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2017-09-16&endDate=2017-11-14&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:40Z",
+  "sha256": "4a95ee3fcdcc2fdc41adcb9172b24bf72bd04db506b23991cc92c96c5547c48a",
+  "records": 51
+ },
+ {
+  "file": "donki_2017-11-15_2018-01-13.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2017-11-15&endDate=2018-01-13&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:41Z",
+  "sha256": "f39df99ba96e24358e120e4ff98faa670240e9fa1466086ac4849cd734ef6c0a",
+  "records": 17
+ },
+ {
+  "file": "donki_2018-01-14_2018-03-14.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2018-01-14&endDate=2018-03-14&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:43Z",
+  "sha256": "deff310bdfb5a21a5e938dac67e474eee0c11703dbe896f9c30930f802edacae",
+  "records": 15
+ },
+ {
+  "file": "donki_2018-03-15_2018-05-13.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2018-03-15&endDate=2018-05-13&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:45Z",
+  "sha256": "ec92101571bd6f97d81176d1d418de1be4020fd52f7672871b98dc1367a276cc",
+  "records": 14
+ },
+ {
+  "file": "donki_2018-05-14_2018-07-12.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2018-05-14&endDate=2018-07-12&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:47Z",
+  "sha256": "2ec6bcba6608d27d974ad17241669fa5253cbfe25f7436eef42f0ef3f56c5ccc",
+  "records": 15
+ },
+ {
+  "file": "donki_2018-07-13_2018-09-10.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2018-07-13&endDate=2018-09-10&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:48Z",
+  "sha256": "8209ad5d1f781945004c0949f5934c004f9def04d4ce0f5a7169e615455abf33",
+  "records": 5
+ },
+ {
+  "file": "donki_2018-09-11_2018-11-09.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2018-09-11&endDate=2018-11-09&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:50Z",
+  "sha256": "a2d07222aa8954672e0d06afc84a589b9b9fbaa21265d1ebbc3965df910bd95a",
+  "records": 4
+ },
+ {
+  "file": "donki_2018-11-10_2019-01-08.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2018-11-10&endDate=2019-01-08&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:52Z",
+  "sha256": "3455e94534447fa817c967d0f353f6b019381839698cd616271119dce9ffb4ca",
+  "records": 10
+ },
+ {
+  "file": "donki_2019-01-09_2019-03-09.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2019-01-09&endDate=2019-03-09&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:54Z",
+  "sha256": "c241f01eb9d42664f2c6271110d1d2ec1308ccecfe3597090ccc4533c8ab44eb",
+  "records": 16
+ },
+ {
+  "file": "donki_2019-03-10_2019-05-08.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2019-03-10&endDate=2019-05-08&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:56Z",
+  "sha256": "37da9b967e08f3e2be8140ecc2f8f6a7ffdac1a40f835f9f7475e05004cdb526",
+  "records": 26
+ },
+ {
+  "file": "donki_2019-05-09_2019-07-07.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2019-05-09&endDate=2019-07-07&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:58Z",
+  "sha256": "a1d6ede75a5d1e0ff9653897548265aa44817fce8df791abd42c57900898c962",
+  "records": 13
+ },
+ {
+  "file": "donki_2019-07-08_2019-09-05.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2019-07-08&endDate=2019-09-05&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:58:59Z",
+  "sha256": "7568d3c2811015de111b4debbdb820373b19615bbc031121b04f27bb07beff15",
+  "records": 7
+ },
+ {
+  "file": "donki_2019-09-06_2019-11-04.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2019-09-06&endDate=2019-11-04&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:01Z",
+  "sha256": "c47fc7f2e343b19c8be5b9a8c5e7fcbf64e4ad6df6e78f14b35d659a6a0ef9bb",
+  "records": 7
+ },
+ {
+  "file": "donki_2019-11-05_2020-01-03.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2019-11-05&endDate=2020-01-03&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:03Z",
+  "sha256": "59fbce51209410be5fdff17e65bb978654ab27ff0e62ace286966a283ac19700",
+  "records": 6
+ },
+ {
+  "file": "donki_2020-01-04_2020-03-03.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-01-04&endDate=2020-03-03&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:05Z",
+  "sha256": "c02dea256124e140940ca1f1796fc14523266332fffd925539cb8dae357174f6",
+  "records": 13
+ },
+ {
+  "file": "donki_2020-03-04_2020-05-02.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-03-04&endDate=2020-05-02&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:07Z",
+  "sha256": "70750236860856a3f75ea57afdc923d5b1f06b66aa4120c2474f01163a5297bf",
+  "records": 10
+ },
+ {
+  "file": "donki_2020-05-03_2020-07-01.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-05-03&endDate=2020-07-01&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:08Z",
+  "sha256": "c6de6abb79258058195879eb149263aa49acd5863cf528b6315344c98d13a1eb",
+  "records": 23
+ },
+ {
+  "file": "donki_2020-07-02_2020-08-30.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-07-02&endDate=2020-08-30&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:10Z",
+  "sha256": "31f516da7e038e2d0778ced8640d19d5b85f345803af716d619548750cdfb194",
+  "records": 33
+ },
+ {
+  "file": "donki_2020-08-31_2020-10-29.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-08-31&endDate=2020-10-29&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:12Z",
+  "sha256": "4feb322b5aadef23ad877bead830615f47da1f3de9ef3ef67862febf8ed91d18",
+  "records": 30
+ },
+ {
+  "file": "donki_2020-10-30_2020-12-28.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-10-30&endDate=2020-12-28&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:14Z",
+  "sha256": "4efde2a8325650ea5238ccc5fd92e21e4f8d706da1c568a97e77dcf62144e9b9",
+  "records": 47
+ },
+ {
+  "file": "donki_2020-12-29_2021-02-26.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2020-12-29&endDate=2021-02-26&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:16Z",
+  "sha256": "42d50b7aafe2341f6c3679e2c3ac4b21e1ab48fd79196ec0a3fe0e4e0794e784",
+  "records": 49
+ },
+ {
+  "file": "donki_2021-02-27_2021-04-27.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2021-02-27&endDate=2021-04-27&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:18Z",
+  "sha256": "5d3ff2e1c984d38bde60aa8544446fd44617d91b07683f2926bc051cbbbebbbd",
+  "records": 55
+ },
+ {
+  "file": "donki_2021-04-28_2021-06-26.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2021-04-28&endDate=2021-06-26&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:20Z",
+  "sha256": "e6334db298aa54a5cae42aa9b4a710f1637d0f716244b3438d49b973095954d4",
+  "records": 82
+ },
+ {
+  "file": "donki_2021-06-27_2021-08-25.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2021-06-27&endDate=2021-08-25&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:21Z",
+  "sha256": "51c69e169279a31795e310c8853a4987b0e03be40d2f5d9b06c75297058b01a6",
+  "records": 101
+ },
+ {
+  "file": "donki_2021-08-26_2021-10-24.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2021-08-26&endDate=2021-10-24&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:23Z",
+  "sha256": "f33db368292620d598d4d851e4736ff1054315bffe8aec2312d952dae73744cd",
+  "records": 121
+ },
+ {
+  "file": "donki_2021-10-25_2021-12-23.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2021-10-25&endDate=2021-12-23&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:25Z",
+  "sha256": "9fdd2c4babd0b370f3d72c53ffb01d98d954834caba743e8a4af44725e6460bd",
+  "records": 135
+ },
+ {
+  "file": "donki_2021-12-24_2022-02-21.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2021-12-24&endDate=2022-02-21&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:27Z",
+  "sha256": "bb374657ffa6ab0537fe6b12956b40fc23903a5892b7dcd7bc2ec9ce22906066",
+  "records": 157
+ },
+ {
+  "file": "donki_2022-02-22_2022-04-22.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2022-02-22&endDate=2022-04-22&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:29Z",
+  "sha256": "7d4c9a5265b9af3a120748a0ac9681e2f7570559b132b2e5786bf1ebed6b0b76",
+  "records": 139
+ },
+ {
+  "file": "donki_2022-04-23_2022-06-21.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2022-04-23&endDate=2022-06-21&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:31Z",
+  "sha256": "cdb828d650062308ecad1e65a37404412b9c9256d4a9f9f595c9eb86af797bd3",
+  "records": 171
+ },
+ {
+  "file": "donki_2022-06-22_2022-08-20.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2022-06-22&endDate=2022-08-20&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:33Z",
+  "sha256": "e43f86075be6d9cf7d7010c889a8697f9d0025bda1106e1bbffa7409f1d4b65d",
+  "records": 191
+ },
+ {
+  "file": "donki_2022-08-21_2022-10-19.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2022-08-21&endDate=2022-10-19&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:35Z",
+  "sha256": "529f4eadd6887860ff36b57c7debf524bf141652b25680215bd6b30f68e1ebfb",
+  "records": 155
+ },
+ {
+  "file": "donki_2022-10-20_2022-12-18.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2022-10-20&endDate=2022-12-18&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:37Z",
+  "sha256": "798c21c2671b9d8a2dc835b4793b3d6ebfec1b361aa1cf6fec1f8b2998b0af14",
+  "records": 236
+ },
+ {
+  "file": "donki_2022-12-19_2023-02-16.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2022-12-19&endDate=2023-02-16&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:39Z",
+  "sha256": "80753f1e9d5ff1e5ff7393938dda471787d7ee3ac634d97ddb2b40527b859cc0",
+  "records": 231
+ },
+ {
+  "file": "donki_2023-02-17_2023-04-17.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2023-02-17&endDate=2023-04-17&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:41Z",
+  "sha256": "0b30bb2b80d578b9718c70e373f34b6bcfa703e8bd3f53bb4bbdd2f2ca6ec18e",
+  "records": 238
+ },
+ {
+  "file": "donki_2023-04-18_2023-06-16.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2023-04-18&endDate=2023-06-16&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:43Z",
+  "sha256": "f122f3f6732262b85ba49edd4edb75292e392534ca6bcbb57d988371ad0bb0e4",
+  "records": 231
+ },
+ {
+  "file": "donki_2023-06-17_2023-08-15.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2023-06-17&endDate=2023-08-15&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:45Z",
+  "sha256": "88a0e89482f46e9c52d3bb286f7b950dd3e4451aee53e04cfd67d749b40b9dc2",
+  "records": 193
+ },
+ {
+  "file": "donki_2023-08-16_2023-10-14.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2023-08-16&endDate=2023-10-14&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:47Z",
+  "sha256": "f7bd8e141271f524008ce0971ff0b548d1aff0d4f67daea9487b9476b7c01d8c",
+  "records": 173
+ },
+ {
+  "file": "donki_2023-10-15_2023-12-13.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2023-10-15&endDate=2023-12-13&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:49Z",
+  "sha256": "a9985cdd438c37f7a3c97cb8b3853dabacfe09e9e9fc263d3b734f681c54d200",
+  "records": 169
+ },
+ {
+  "file": "donki_2023-12-14_2023-12-31.json",
+  "url": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2023-12-14&endDate=2023-12-31&mostAccurateOnly=false&speed=0&halfAngle=0",
+  "retrieved_utc": "2026-12-04T07:59:51Z",
+  "sha256": "95ac3531b98e339f4882a3b5fef72d0502c4846809620219ea8e82a63e98ca87",
+  "records": 61
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "note": "Report-only recount of the counted C25T study (scenario E1: no core slope and no far-component slope, with a far component of the fitted size present). Share of data sets in which model C25, which has no far component, reaches at least the real z.",
+  "source": "br_censored/c25t/rows_confirm_8282c40666c8.jsonl",
+  "source_sha256": "da4a8383d8f750518b88587792b2542008975c33a1ec788755ba96c1967ea2cc",
+  "real_z": 2.55,
+  "valid_c25_fits": 97,
+  "share_at_or_above_real_z": 0.14432989690721648,
+  "share_declaring_at_1.96": 0.28865979381443296,
+  "z_95th_percentile": 3.4228569107549136
+}

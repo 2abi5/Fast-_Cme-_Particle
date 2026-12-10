@@ -1,0 +1,19 @@
+{
+  "note": "Report-only recount of the counted part Q store: how often the projection correction alone, applied to fixed-width data, reaches the ratio and the z that the real de-projected fit gives.",
+  "source": "br_censored/conf/rows_q_720fa49ceed9.jsonl",
+  "source_sha256": "07bd97cce13ee77272f52cd628b1511eacac82fa815a8b15ae5aeb61d70ca606",
+  "observed_ratio": 1.1445318501035062,
+  "observed_z": 2.2014895548247893,
+  "valid_null_sets": 100,
+  "share_ratio_at_or_above_observed": 0.03,
+  "share_z_at_or_above_observed": 0.01,
+  "null_ratio_percentiles": {
+    "0.5": 1.0128525125486683,
+    "0.95": 1.112323384179247,
+    "0.975": 1.1462056202191067
+  },
+  "null_z_percentiles": {
+    "0.95": 1.787701455376064,
+    "0.975": 2.054262840435467
+  }
+}

@@ -1,0 +1,25 @@
+limit -1.664; 0 saved, 400 to run
+  20/400
+  40/400
+  60/400
+  80/400
+  100/400
+  120/400
+  140/400
+  160/400
+  180/400
+  200/400
+  220/400
+  240/400
+  260/400
+  280/400
+  300/400
+  320/400
+  340/400
+  360/400
+  380/400
+  400/400
+R_s000 truth 0.00: declared 0.06 | mean s1 +0.001 sd 0.028 | median se 0.028 | 95% coverage 0.94 | detection share 0.695 | on a bound 0
+R_s005 truth 0.05: declared 0.33 | mean s1 +0.050 sd 0.028 | median se 0.029 | 95% coverage 0.95 | detection share 0.695 | on a bound 0
+R_s010 truth 0.10: declared 0.91 | mean s1 +0.097 sd 0.028 | median se 0.030 | 95% coverage 0.96 | detection share 0.697 | on a bound 0
+R_s020 truth 0.20: declared 1.00 | mean s1 +0.193 sd 0.037 | median se 0.034 | 95% coverage 0.89 | detection share 0.704 | on a bound 0

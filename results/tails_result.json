@@ -1,0 +1,71 @@
+{
+  "by_cut": {
+    "180.0": {
+      "s1": 0.041751144665898604,
+      "se": 0.028697578962885138,
+      "low": -0.014496110101356263,
+      "high": 0.09799839943315347,
+      "declared": false,
+      "converged": true,
+      "at_bound": [],
+      "harmless_bounds": [
+        "outlier_share (low)"
+      ],
+      "eruptions": 435,
+      "rows": 1015,
+      "detections": 709,
+      "width_ratio": {
+        "z_gap": 2.1924147416405377,
+        "ratio": 1.095856035082058,
+        "low": 0.9687182379516216,
+        "high": 1.2396798187315046
+      },
+      "interpretable": true
+    },
+    "135.0": {
+      "s1": -0.021672458128603467,
+      "se": 0.032845810257428554,
+      "low": -0.08605024623316343,
+      "high": 0.042705329975956496,
+      "declared": false,
+      "converged": true,
+      "at_bound": [],
+      "harmless_bounds": [
+        "outlier_share (low)"
+      ],
+      "eruptions": 421,
+      "rows": 815,
+      "detections": 641,
+      "width_ratio": {
+        "z_gap": 2.1520237525306527,
+        "ratio": 0.9544312700252398,
+        "low": 0.8309528922126992,
+        "high": 1.096258353197739
+      },
+      "interpretable": true
+    },
+    "90.0": {
+      "s1": 0.03596044810825361,
+      "se": 0.05817803450333844,
+      "low": -0.07806849951828973,
+      "high": 0.14998939573479694,
+      "declared": false,
+      "converged": true,
+      "at_bound": [],
+      "harmless_bounds": [
+        "outlier_share (low)"
+      ],
+      "eruptions": 389,
+      "rows": 584,
+      "detections": 517,
+      "width_ratio": {
+        "z_gap": 2.1892605992371266,
+        "ratio": 1.0819086957660793,
+        "low": 0.8428955005627071,
+        "high": 1.388696968002355
+      },
+      "interpretable": true
+    }
+  },
+  "sensitive": false
+}

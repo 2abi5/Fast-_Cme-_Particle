@@ -1,0 +1,21 @@
+22a22cef430bb6bbe3bf6de71b4e2bcf2302afa7386516ca6883b29e5c6d255c
+# locked 2026-11-29 after practice, the pre-lock review fixes, rules revision 1 (alpha <= 6), test_c25 7/7 and dry run 2 of real_c25
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/c25_inputs.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/c25_model.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/power.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/real_c25.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/test_c25.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/calib.json
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/period_truth.json
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/c25/data/sep-sc25.csv
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/v2/model.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/v2/gate.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/v2/real_data.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/model.py
+#   /home/dmlab/Abinash/parker_gate_transformer/rows.npz
+#   /home/dmlab/Abinash/parker_gate_transformer/ml_venue/real_values.npz
+#   /home/dmlab/Abinash/parker_multisc_inventory/observations.csv
+#   /home/dmlab/Abinash/parker_multisc_inventory/data/serpentine_observers.csv
+#   /home/dmlab/Abinash/parker_multisc_inventory/data/space_sta.csv
+#   /home/dmlab/Abinash/parker_multisc_inventory/data/space_solo.csv
+#   /home/dmlab/Abinash/parker_multisc_inventory/data/space_psp.csv

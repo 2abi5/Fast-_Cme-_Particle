@@ -1,0 +1,156 @@
+{
+  "grids": {
+    "G0": {
+      "nodes_requested": [
+        23,
+        61,
+        45
+      ],
+      "radius": 4.5,
+      "nodes_kept": 30351
+    },
+    "G1": {
+      "nodes_requested": [
+        45,
+        61,
+        45
+      ],
+      "radius": 4.5,
+      "nodes_kept": 60705
+    },
+    "G2": {
+      "nodes_requested": [
+        45,
+        121,
+        89
+      ],
+      "radius": 4.5,
+      "nodes_kept": 243157
+    },
+    "G3": {
+      "nodes_requested": [
+        23,
+        61,
+        45
+      ],
+      "radius": 5.5,
+      "nodes_kept": 49587
+    }
+  },
+  "A1": {
+    "G0": {
+      "primary": {
+        "loss": 1697.768507603152,
+        "max_rel_event": 8.881784197001248e-16
+      },
+      "modelT": {
+        "loss": 1683.1547763072158,
+        "max_rel_event": 8.881784197001248e-16
+      },
+      "c25t": {
+        "loss": 1755.5500310474895,
+        "max_rel_event": 0.0
+      }
+    },
+    "G1": {
+      "primary": {
+        "loss": 1697.7630618120018,
+        "max_rel_event": 0.0012340242804836175
+      },
+      "modelT": {
+        "loss": 1683.139159275973,
+        "max_rel_event": 0.010910182085018916
+      },
+      "c25t": {
+        "loss": 1758.7958584188395,
+        "max_rel_event": 0.3189276130531263
+      }
+    },
+    "G2": {
+      "primary": {
+        "loss": 1697.7666302884193,
+        "max_rel_event": 0.0012342533064119763
+      },
+      "modelT": {
+        "loss": 1683.139028467006,
+        "max_rel_event": 0.0108533990904626
+      },
+      "c25t": {
+        "not_run": "exceeds GPU memory for this model's row count"
+      }
+    },
+    "G3": {
+      "primary": {
+        "loss": 1697.7779965843679,
+        "max_rel_event": 0.010267213150065976
+      },
+      "modelT": {
+        "loss": 1683.1710245028764,
+        "max_rel_event": 0.004687523294587023
+      },
+      "c25t": {
+        "loss": 1755.5463235930733,
+        "max_rel_event": 0.03345567307582537
+      }
+    }
+  },
+  "A2": {
+    "G1": {
+      "best": {
+        "shift": -0.5,
+        "loss": 1697.7629333336372,
+        "s1": 0.04183654748340131,
+        "se_s1": 0.0285529211714312,
+        "converged": true,
+        "seconds": 32.98062992095947
+      },
+      "starts": [
+        {
+          "shift": -1.0,
+          "loss": 1697.7629333337547,
+          "s1": 0.04183654935438258,
+          "se_s1": 0.028552920912458857,
+          "converged": true,
+          "seconds": 33.074756383895874
+        },
+        {
+          "shift": -0.5,
+          "loss": 1697.7629333336372,
+          "s1": 0.04183654748340131,
+          "se_s1": 0.0285529211714312,
+          "converged": true,
+          "seconds": 32.98062992095947
+        },
+        {
+          "shift": 0.0,
+          "loss": 1697.7629333337577,
+          "s1": 0.04183654954244595,
+          "se_s1": 0.02855292091701024,
+          "converged": true,
+          "seconds": 33.430867433547974
+        },
+        {
+          "shift": 0.5,
+          "loss": 1697.7629333337807,
+          "s1": 0.0418365494336226,
+          "se_s1": 0.028552920889566392,
+          "converged": true,
+          "seconds": 33.667319536209106
+        },
+        {
+          "shift": 1.0,
+          "loss": 1697.762933333745,
+          "s1": 0.041836549633729694,
+          "se_s1": 0.02855292088883929,
+          "converged": true,
+          "seconds": 33.826207876205444
+        }
+      ],
+      "delta_s1_vs_frozen": 8.540281750099576e-05
+    },
+    "G2": {
+      "not_run": "refit skipped: 243157 nodes x 1015 rows exceeds GPU memory for the two-stage fit; part A1 reports this grid's likelihood at the stored theta instead"
+    }
+  },
+  "A3": {}
+}

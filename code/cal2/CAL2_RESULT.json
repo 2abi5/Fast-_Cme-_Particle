@@ -1,0 +1,385 @@
+{
+  "code": "62c74f9f27f3fb4e86453bd9af9277b17b4bbcc8c2bb6822e2f97fd232d567e1",
+  "rules_sha256": "8e1eb9e68d0101748977c4415ba40c5acb73e5338ec16ffbfc3491a474b82a9b",
+  "inputs": {
+    "real_result.json": "d43bcf5cfe52126356380e841a7e588056b4cc701e4b462bfa2293255e37133e",
+    "tail_real_tail_result.json": "953d8f167d1d873dcca269b125d4ed8cf415552ef5eb4bdc9410d8e58fcb238d",
+    "robust_rows_stage2.jsonl": "72b5343ced4b7b8b10e8d7155aa4f15244a604a7196b35adfb86b822e413c887",
+    "fpe_real_fpe_result.json": "e3fbff67516a546d4540d00efb6857369c318b7fc03f43ef84e50a21da376d44",
+    "rows_q": "07bd97cce13ee77272f52cd628b1511eacac82fa815a8b15ae5aeb61d70ca606"
+  },
+  "environment": {
+    "python": "3.12.2",
+    "numpy": "2.2.6",
+    "torch": "2.5.1+cu121"
+  },
+  "parts": {
+    "A": {
+      "attempted": 100,
+      "errors": 0,
+      "complete": true,
+      "regeneration_failed_reps": [],
+      "plain_five_unit": {
+        "attempted": 100,
+        "valid": 100,
+        "valid_share": 1.0,
+        "declaration_rate": 0.04,
+        "wilson95": [
+          0.015663050551848016,
+          0.09837217232607373
+        ],
+        "declaration_rate_all_invalid_declared": 0.04,
+        "declaration_rate_all_invalid_not": 0.04,
+        "s1_quantiles": [
+          -0.055680116736829904,
+          0.003615328726571199,
+          0.0493472135540382
+        ],
+        "ratio_quantiles": [
+          0.8850879345528038,
+          1.0079587539344916,
+          1.114258251422831
+        ],
+        "median_s1": 0.003615328726571199,
+        "median_bias": 0.003615328726571199,
+        "sd_s1": 0.028406432942826732,
+        "median_se": 0.029131840860525424,
+        "k_factor": 1.0,
+        "median_a1": 1.7282303769292637,
+        "median_s0": -0.09045609709361203,
+        "bounds_hit": [],
+        "coverage": {
+          "nominal": 0.96,
+          "k_widened": 0.96,
+          "bias_shifted": 0.96
+        }
+      },
+      "corrected_five_unit": {
+        "attempted": 100,
+        "valid": 100,
+        "valid_share": 1.0,
+        "declaration_rate": 0.12,
+        "wilson95": [
+          0.06999337365267776,
+          0.19812268002908368
+        ],
+        "declaration_rate_all_invalid_declared": 0.12,
+        "declaration_rate_all_invalid_not": 0.12,
+        "s1_quantiles": [
+          -0.06343575269157227,
+          0.005257138167662249,
+          0.06011257873088336
+        ],
+        "ratio_quantiles": [
+          0.8705069424476471,
+          1.0115659757673092,
+          1.1405336283529703
+        ],
+        "median_s1": 0.005257138167662249,
+        "median_bias": 0.005257138167662249,
+        "sd_s1": 0.031091856418065847,
+        "median_se": 0.028361472911066075,
+        "k_factor": 1.0962708641952947,
+        "median_a1": 1.462726403777871,
+        "median_s0": -0.09203898436218945,
+        "bounds_hit": [],
+        "coverage": {
+          "nominal": 0.88,
+          "k_widened": 0.95,
+          "bias_shifted": 0.89
+        }
+      },
+      "paired": {
+        "plain": {
+          "both": 4,
+          "five_only": 0,
+          "single_only": 0,
+          "neither": 96,
+          "discordant": []
+        },
+        "corrected": {
+          "both": 10,
+          "five_only": 2,
+          "single_only": 0,
+          "neither": 88,
+          "discordant": [
+            {
+              "rep": 5,
+              "z_five": 2.0484643464046752,
+              "z_single": 1.787701455376064
+            },
+            {
+              "rep": 89,
+              "z_five": 2.0740032428268567,
+              "z_single": 0.9953560815359608
+            }
+          ]
+        }
+      },
+      "abs_s1_change": {
+        "plain": {
+          "median": 3.4417672141115463e-09,
+          "max": 0.009411408322723785
+        },
+        "corrected": {
+          "median": 1.4823049922924048e-09,
+          "max": 0.008615778565043392
+        }
+      },
+      "loss_improvement_over_shift0": {
+        "share_above_1e-6": 0.09,
+        "median": 1.1937117960769683e-11,
+        "max": 4.207555684051613
+      },
+      "single_unit_rates_stored": {
+        "plain": 0.04,
+        "corrected": 0.1
+      },
+      "part_Q_reading_five_unit": "(i) at most 0.15: the bound is conservative with respect to projection, subject to Precedence",
+      "qj_replacements_five_unit": {
+        "QjRate": 0.12,
+        "QjRatePlain": 0.04,
+        "QjRatioMed": 1.0115659757673092,
+        "QjShare_ratio_ge_real": 0.03,
+        "QjShareZ_ge_real": 0.01,
+        "z_percentiles_2.5_95_97.5": [
+          -2.377100004780467,
+          1.9989333258855384,
+          2.064627118615532
+        ]
+      },
+      "size_statement": "five-unit plain rate 0.040 at or below 0.08; no widening needed; k_A = 1.000",
+      "sec4_sentence": "its data sets were fitted from one unit; Part A measured the single-to-five-unit difference on part Q's null (median |delta s1| = 3.44e-09, maximum = 9.41e-03)"
+    },
+    "B1": {
+      "truth_label": "the far component as fitted (model T)",
+      "truth_s1": 0.0,
+      "truth_p": 2.0,
+      "truth_dt": 0.0,
+      "attempted": 200,
+      "errors": 0,
+      "complete": true,
+      "valid": 200,
+      "valid_share": 1.0,
+      "declaration_rate": 0.79,
+      "wilson95": [
+        0.7283526118460081,
+        0.8407167047213658
+      ],
+      "declaration_rate_all_invalid_declared": 0.79,
+      "declaration_rate_all_invalid_not": 0.79,
+      "s1_quantiles": [
+        0.02876884330146107,
+        0.06974877569430996,
+        0.1246025914094878
+      ],
+      "ratio_quantiles": [
+        1.0651044234299214,
+        1.16522903602767,
+        1.3141352907854753
+      ],
+      "median_s1": 0.06974877569430996,
+      "median_bias": 0.06974877569430996,
+      "sd_s1": 0.02480449831246586,
+      "median_se": 0.027850134351423174,
+      "k_factor": 1.0,
+      "median_a1": 1.7672749648723485,
+      "median_s0": -0.09334709499823432,
+      "bounds_hit": [],
+      "coverage": {
+        "nominal": 0.21,
+        "k_widened": 0.21,
+        "bias_shifted": 0.97
+      },
+      "detections_simulated": [
+        694.0,
+        713.5,
+        734.025
+      ],
+      "detections_real": 709,
+      "size_label": "over-sized",
+      "bias_label": "biased (+)",
+      "consequence": {
+        "bias_corrected_pooled_ratio": 0.9405646469332294,
+        "interval": [
+          0.8314353115810649,
+          1.0640176604700005
+        ],
+        "driver": "bias",
+        "interval_quoted": "bias-shifted",
+        "sign_sentence": "overstates s1 by b; the primary point estimate is not read as evidence of widening",
+        "excludes_1": false
+      }
+    },
+    "B2": {
+      "truth_label": "the cusp as fitted (model G)",
+      "truth_s1": 0.0,
+      "truth_p": 1.275353067987855,
+      "truth_dt": 0.0,
+      "attempted": 200,
+      "errors": 0,
+      "complete": true,
+      "valid": 200,
+      "valid_share": 1.0,
+      "declaration_rate": 0.26,
+      "wilson95": [
+        0.20413736892786316,
+        0.32490871391293097
+      ],
+      "declaration_rate_all_invalid_declared": 0.26,
+      "declaration_rate_all_invalid_not": 0.26,
+      "s1_quantiles": [
+        -0.012774469157953867,
+        0.03439466248709829,
+        0.08957904306351668
+      ],
+      "ratio_quantiles": [
+        0.9723818682294971,
+        1.0783227881576702,
+        1.2170062947414781
+      ],
+      "median_s1": 0.03439466248709829,
+      "median_bias": 0.03439466248709829,
+      "sd_s1": 0.028034181579188185,
+      "median_se": 0.02687375549969615,
+      "k_factor": 1.0431806443838918,
+      "median_a1": 1.6075013135809082,
+      "median_s0": -0.06774610045840426,
+      "bounds_hit": [],
+      "coverage": {
+        "nominal": 0.74,
+        "k_widened": 0.755,
+        "bias_shifted": 0.94
+      },
+      "detections_simulated": [
+        703.0,
+        722.0,
+        743.0
+      ],
+      "detections_real": 709,
+      "size_label": "over-sized",
+      "bias_label": "biased (+)",
+      "consequence": {
+        "bias_corrected_pooled_ratio": 1.0163679732317965,
+        "interval": [
+          0.8936717357568162,
+          1.1559097324886287
+        ],
+        "driver": "bias",
+        "interval_quoted": "bias-shifted",
+        "sign_sentence": "overstates s1 by b; the primary point estimate is not read as evidence of widening",
+        "excludes_1": false
+      }
+    },
+    "B4": {
+      "truth_label": "the asymmetric far component as fitted (variant TEW)",
+      "truth_s1": 0.0,
+      "truth_p": 2.0,
+      "truth_dt": 1.4026497454945248,
+      "attempted": 200,
+      "errors": 0,
+      "complete": true,
+      "valid": 200,
+      "valid_share": 1.0,
+      "declaration_rate": 0.705,
+      "wilson95": [
+        0.6384115802925058,
+        0.7638615572809827
+      ],
+      "declaration_rate_all_invalid_declared": 0.705,
+      "declaration_rate_all_invalid_not": 0.705,
+      "s1_quantiles": [
+        0.013690968974575989,
+        0.06464724473483235,
+        0.11726482827211974
+      ],
+      "ratio_quantiles": [
+        1.0304728619229453,
+        1.1522686594468667,
+        1.2931633453459828
+      ],
+      "median_s1": 0.06464724473483235,
+      "median_bias": 0.06464724473483235,
+      "sd_s1": 0.02628344969066679,
+      "median_se": 0.026176520812380567,
+      "k_factor": 1.0040849156025216,
+      "median_a1": 1.7804871108317717,
+      "median_s0": -0.07718027110711319,
+      "bounds_hit": [],
+      "coverage": {
+        "nominal": 0.295,
+        "k_widened": 0.31,
+        "bias_shifted": 0.935
+      },
+      "detections_simulated": [
+        697.0,
+        719.0,
+        737.025
+      ],
+      "detections_real": 709,
+      "size_label": "over-sized",
+      "bias_label": "biased (+)",
+      "consequence": {
+        "bias_corrected_pooled_ratio": 0.9511435329736916,
+        "interval": [
+          0.8403633139276502,
+          1.0765272654388651
+        ],
+        "driver": "bias",
+        "interval_quoted": "bias-shifted",
+        "sign_sentence": "overstates s1 by b; the primary point estimate is not read as evidence of widening",
+        "excludes_1": false
+      }
+    },
+    "C": {
+      "truth_label": "the far component as fitted (model T), s1 = 0.10",
+      "truth_s1": 0.1,
+      "truth_p": 2.0,
+      "truth_dt": 0.0,
+      "attempted": 100,
+      "errors": 0,
+      "complete": true,
+      "valid": 100,
+      "valid_share": 1.0,
+      "declaration_rate": 1.0,
+      "wilson95": [
+        0.9630051925239981,
+        0.9999999999999999
+      ],
+      "declaration_rate_all_invalid_declared": 1.0,
+      "declaration_rate_all_invalid_not": 1.0,
+      "s1_quantiles": [
+        0.08056026116105341,
+        0.13435729651917402,
+        0.17701684796723965
+      ],
+      "ratio_quantiles": [
+        1.1931923831671962,
+        1.3425460592658776,
+        1.474165122672752
+      ],
+      "median_s1": 0.13435729651917402,
+      "median_bias": 0.03435729651917402,
+      "sd_s1": 0.027469774655322004,
+      "median_se": 0.029032623902179314,
+      "k_factor": 1.0,
+      "median_a1": 1.8465356621812874,
+      "median_s0": -0.10404195216201757,
+      "bounds_hit": [],
+      "coverage": {
+        "nominal": 0.85,
+        "k_widened": 0.85,
+        "bias_shifted": 0.97
+      },
+      "detections_simulated": [
+        698.475,
+        713.5,
+        734.525
+      ],
+      "detections_real": 709,
+      "power": 1.0,
+      "statement": "a slope of 0.10 would be detected under the far component as fitted"
+    }
+  },
+  "headline_calibration_worst_case": "over-sized"
+}

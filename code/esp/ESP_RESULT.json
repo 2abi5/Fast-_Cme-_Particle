@@ -1,0 +1,57 @@
+{
+  "rules_sha256": "67f3f717b79c01474bf98ff6298bf5e459332efe957edd68164e3aeb9560538c",
+  "added_rows": 58,
+  "added_detections": 38,
+  "peak_time_missing": 20,
+  "delay_h_quantiles": [
+    1.5333333333333332,
+    3.871388888888889,
+    23.8375
+  ],
+  "delay_h_max": 115.00138888888888,
+  "cuts": {
+    "E36": {
+      "cut_h": 36.0,
+      "dropped": 1,
+      "dropped_by_craft": {
+        "SolO": 1,
+        "PSP": 0
+      },
+      "added_rows_left": 57,
+      "s1_late": 0.15712551642763273,
+      "se_s1_late": 0.06283088338063533,
+      "z": 2.500768857183684,
+      "ratio_late": 1.4111699780821985,
+      "ratio_late_95": [
+        1.0523151414660905,
+        1.8923995565302647
+      ],
+      "declared_at_registered_c": true,
+      "loss": 1767.2227080965008,
+      "valid": true,
+      "problem_bounds": []
+    },
+    "E24": {
+      "cut_h": 24.0,
+      "dropped": 2,
+      "dropped_by_craft": {
+        "SolO": 1,
+        "PSP": 1
+      },
+      "added_rows_left": 56,
+      "s1_late": 0.1544134765372992,
+      "se_s1_late": 0.06454864423557104,
+      "z": 2.392203250214914,
+      "ratio_late": 1.402805753295622,
+      "ratio_late_95": [
+        1.0377197183800102,
+        1.896334768073348
+      ],
+      "declared_at_registered_c": true,
+      "loss": 1764.4269165177645,
+      "valid": true,
+      "problem_bounds": []
+    }
+  },
+  "reading": "the declared widening does not rest on late peaks at the added observers"
+}

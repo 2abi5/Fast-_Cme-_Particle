@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "block": "2012",
+      "train_eruptions": 77,
+      "test_eruptions": 69,
+      "network_steps": 200,
+      "ours": -4.748247640298146,
+      "parametric": -4.560177472947886,
+      "linear80": -4.687289057645259,
+      "base": -4.788007409051004
+    },
+    {
+      "block": "2013",
+      "train_eruptions": 146,
+      "test_eruptions": 52,
+      "network_steps": 140,
+      "ours": -5.298066869570612,
+      "parametric": -5.1076269071355025,
+      "linear80": -5.298067190235752,
+      "base": -5.130316485357767
+    },
+    {
+      "block": "2014-20",
+      "train_eruptions": 198,
+      "test_eruptions": 122,
+      "network_steps": 200,
+      "ours": -3.3582506023561622,
+      "parametric": -3.29860498155666,
+      "linear80": -3.292506674710944,
+      "base": -3.4279299301604946
+    },
+    {
+      "block": "2021",
+      "train_eruptions": 320,
+      "test_eruptions": 20,
+      "network_steps": 180,
+      "ours": -3.532624326126048,
+      "parametric": -3.5004109854866634,
+      "linear80": -3.4975421180790414,
+      "base": -3.5849734025126865
+    },
+    {
+      "block": "2022",
+      "train_eruptions": 340,
+      "test_eruptions": 37,
+      "network_steps": 140,
+      "ours": -4.026935298511729,
+      "parametric": -4.017765738415173,
+      "linear80": -4.026935290084853,
+      "base": -3.9933608739470148
+    },
+    {
+      "block": "2023",
+      "train_eruptions": 377,
+      "test_eruptions": 58,
+      "network_steps": 160,
+      "ours": -3.4475567366471758,
+      "parametric": -3.4320670576393355,
+      "linear80": -3.45214519299143,
+      "base": -3.4708213571585778
+    }
+  ],
+  "comparisons": {
+    "ours - parametric": [
+      -0.08949281354789863,
+      -0.15457801770418295,
+      -0.026635266234844933
+    ],
+    "ours - linear80": [
+      -0.03536982878755897,
+      -0.09799955097103263,
+      0.024260656070070427
+    ],
+    "parametric - base": [
+      0.09975917630071268,
+      0.05068685808559116,
+      0.1477725480835292
+    ]
+  },
+  "Q1": false,
+  "test_eruptions": 358,
+  "learned_width_ratio_all_real": 1.0454959786305915
+}

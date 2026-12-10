@@ -1,0 +1,20 @@
+{
+  "fixed_width_deg": 35.14655458781254,
+  "near_earth_limit": -2.3025850929940455,
+  "median_margin": {
+    "slow": 1.6748025077070752,
+    "fast": 7.16471851237763
+  },
+  "median_half_detection_deg": {
+    "slow": 64.32496472049344,
+    "fast": 133.044612369786
+  },
+  "ratio": 2.0683200208176564,
+  "compare": {
+    "flag_trained_transformer_real_deg": [
+      73,
+      153
+    ],
+    "its_ratio": 2.095890410958904
+  }
+}

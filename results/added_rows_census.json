@@ -1,0 +1,20 @@
+{
+  "added_rows": 58,
+  "inside_half_au": 16,
+  "r_min": 0.23,
+  "r_max": 1.01,
+  "by_craft": {
+    "SolO": {
+      "rows": 32,
+      "r_min": 0.33,
+      "r_max": 1.01,
+      "inside_half_au": 11
+    },
+    "PSP": {
+      "rows": 26,
+      "r_min": 0.23,
+      "r_max": 0.81,
+      "inside_half_au": 5
+    }
+  }
+}

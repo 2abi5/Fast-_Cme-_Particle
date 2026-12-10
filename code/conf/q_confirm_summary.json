@@ -1,0 +1,28 @@
+{
+  "code": "720fa49ceed91571dd2ac3fcc6be49185f1394e43699262bce846e9f28833ec8",
+  "store": "rows_q_720fa49ceed9.jsonl",
+  "data_sets": 100,
+  "errors": 0,
+  "valid_share": 1.0,
+  "declared_share_corrected": 0.1,
+  "declared_share_uncorrected": 0.04,
+  "s1_q": [
+    -0.0634357524035719,
+    0.00525715847763778,
+    0.06011257039388442
+  ],
+  "ratio_q": [
+    0.8705069430029168,
+    1.011566020656991,
+    1.1405336073004793
+  ],
+  "s1_uncorrected_q": [
+    -0.05568011589482135,
+    0.0036957155667849736,
+    0.048822452484742276
+  ],
+  "median_bias_s1": 0.00525715847763778,
+  "median_seconds": 76.95551085472107,
+  "complete": true,
+  "reading": "the correction does not manufacture a slope (declaration rate at most 0.15): the published bound is conservative with respect to projection errors"
+}

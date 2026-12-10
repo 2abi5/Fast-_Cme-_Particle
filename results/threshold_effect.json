@@ -1,0 +1,67 @@
+{
+  "speed_third_median_km_s": [
+    498.00000238971546,
+    828.0000031785061,
+    1319.0000304514274
+  ],
+  "real_data_fitted_width_deg": [
+    63.17130784869776,
+    95.81202142465102,
+    168.42286679699228
+  ],
+  "scenarios": [
+    {
+      "true_intensity_width_deg": 43.0,
+      "scatter_dex": 0.5,
+      "median_fitted_width_deg": [
+        66.72900470828296,
+        90.77516532478444,
+        148.93919742240502
+      ],
+      "share_fast_wider_than_slow": 1.0,
+      "share_fast_over_slow_at_least_real": 0.0,
+      "expected_detection_beyond_90": [
+        0.08566242937861793,
+        0.28198533912709095,
+        0.6320103603544162
+      ]
+    },
+    {
+      "true_intensity_width_deg": 43.0,
+      "scatter_dex": 0.8,
+      "median_fitted_width_deg": [
+        73.24550886380152,
+        93.73140978986814,
+        149.07825657757905
+      ],
+      "share_fast_wider_than_slow": 1.0,
+      "share_fast_over_slow_at_least_real": 0.0,
+      "expected_detection_beyond_90": [
+        0.15057725874291086,
+        0.33684837682923496,
+        0.6442996370806275
+      ]
+    },
+    {
+      "true_intensity_width_deg": 43.0,
+      "scatter_dex": 1.1,
+      "median_fitted_width_deg": [
+        81.31798964468737,
+        99.87950934739345,
+        151.10072444962282
+      ],
+      "share_fast_wider_than_slow": 1.0,
+      "share_fast_over_slow_at_least_real": 0.0,
+      "expected_detection_beyond_90": [
+        0.21729272471287453,
+        0.38849975747618853,
+        0.6542240665282033
+      ]
+    }
+  ],
+  "real_detection_beyond_90": [
+    0.23357664048671722,
+    0.3819444477558136,
+    0.6965517401695251
+  ]
+}

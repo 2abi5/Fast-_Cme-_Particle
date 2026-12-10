@@ -1,0 +1,147 @@
+{
+  "A": {
+    "table": [
+      {
+        "third": "slowest third",
+        "band": "0-30",
+        "cases": 83,
+        "observed": 0.9397590361445783,
+        "low": 0.8666157190676159,
+        "high": 0.973996598958118,
+        "predicted_fixed_width": 0.9381946835131263,
+        "predicted_fitted": 0.9381496966671304
+      },
+      {
+        "third": "slowest third",
+        "band": "30-60",
+        "cases": 76,
+        "observed": 0.8421052631578947,
+        "low": 0.7439856754572561,
+        "high": 0.9073050294981763,
+        "predicted_fixed_width": 0.8761049380766592,
+        "predicted_fitted": 0.8710575070103058
+      },
+      {
+        "third": "slowest third",
+        "band": "60-90",
+        "cases": 46,
+        "observed": 0.5217391304347826,
+        "low": 0.38137413072804033,
+        "high": 0.6587531056595433,
+        "predicted_fixed_width": 0.6367612902265746,
+        "predicted_fitted": 0.619626925569786
+      },
+      {
+        "third": "slowest third",
+        "band": "90-120",
+        "cases": 42,
+        "observed": 0.3333333333333333,
+        "low": 0.2101246707235726,
+        "high": 0.48447492623166194,
+        "predicted_fixed_width": 0.41774823241692116,
+        "predicted_fitted": 0.3976078368976585
+      },
+      {
+        "third": "slowest third",
+        "band": "120-150",
+        "cases": 59,
+        "observed": 0.23728813559322035,
+        "low": 0.14694618592462405,
+        "high": 0.3597489070640274,
+        "predicted_fixed_width": 0.18629274676793664,
+        "predicted_fitted": 0.17073510782747287
+      },
+      {
+        "third": "slowest third",
+        "band": "150-180",
+        "cases": 47,
+        "observed": 0.14893617021276595,
+        "low": 0.07406719996431722,
+        "high": 0.2768562242359355,
+        "predicted_fixed_width": 0.14380519013789378,
+        "predicted_fitted": 0.1328273858351668
+      },
+      {
+        "third": "fastest third",
+        "band": "0-30",
+        "cases": 67,
+        "observed": 0.9701492537313433,
+        "low": 0.8975344443664799,
+        "high": 0.991775305161102,
+        "predicted_fixed_width": 0.9950897940737143,
+        "predicted_fitted": 0.995251498752965
+      },
+      {
+        "third": "fastest third",
+        "band": "30-60",
+        "cases": 67,
+        "observed": 0.9701492537313433,
+        "low": 0.8975344443664799,
+        "high": 0.991775305161102,
+        "predicted_fixed_width": 0.9853861780009013,
+        "predicted_fitted": 0.9870574972456774
+      },
+      {
+        "third": "fastest third",
+        "band": "60-90",
+        "cases": 51,
+        "observed": 0.9215686274509803,
+        "low": 0.8150005368740411,
+        "high": 0.9690778032115107,
+        "predicted_fixed_width": 0.9216855623105238,
+        "predicted_fitted": 0.9294602489434093
+      },
+      {
+        "third": "fastest third",
+        "band": "90-120",
+        "cases": 61,
+        "observed": 0.819672131147541,
+        "low": 0.7052584365187893,
+        "high": 0.8962085987594663,
+        "predicted_fixed_width": 0.7718506698936729,
+        "predicted_fitted": 0.794816375474557
+      },
+      {
+        "third": "fastest third",
+        "band": "120-150",
+        "cases": 34,
+        "observed": 0.5294117647058824,
+        "low": 0.3673671298006892,
+        "high": 0.6854849552491152,
+        "predicted_fixed_width": 0.5032031905149448,
+        "predicted_fitted": 0.5438883408629982
+      },
+      {
+        "third": "fastest third",
+        "band": "150-180",
+        "cases": 44,
+        "observed": 0.6818181818181818,
+        "low": 0.5344310393781775,
+        "high": 0.8000069228914657,
+        "predicted_fixed_width": 0.5008355559476059,
+        "predicted_fitted": 0.5390116247049908
+      }
+    ],
+    "beyond_90_fast_minus_slow": {
+      "observed": 0.468549484736535,
+      "low": 0.3552758498619413,
+      "high": 0.5760214430174275,
+      "predicted_fixed_width": 0.3818659896236339
+    },
+    "rule_A_explained_at_fixed_width": true
+  },
+  "B": {
+    "eruptions_used": 46,
+    "left_out_wrong_curvature": 3,
+    "median_width_deg": 38.14029882429936,
+    "slope_ln_width_per_sd": -0.11472004615171177,
+    "slope_low": -0.2686659165324154,
+    "slope_high": 0.0437581580005654,
+    "z_gap": 1.7621417661076793,
+    "ratio": 0.8169699344535433,
+    "ratio_low": 0.6228637819535955,
+    "ratio_high": 1.0801588112946323,
+    "pearson_width_vs_speed": -0.23743330592253906,
+    "pearson_p": 0.11209475614341022
+  }
+}

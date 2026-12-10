@@ -1,0 +1,158 @@
+--- ../c25t/study.py	2026-11-30 10:00:02.126238374 -0700
++++ study_g1.py	2026-12-09 21:55:30.065894651 -0700
+@@ -1,12 +1,17 @@
+ #!/usr/bin/env python
+-"""Synthetic study of C25T_RULES.md: can this geometry and sample tell E1-E4 apart?  (simulation only)
++"""The counted synthetic study of C25T_RULES.md re-run on the resolved grid G1.  Rules: C25TS_RULES.md.
+ 
+-    CUDA_VISIBLE_DEVICES= python -I study.py calibrate        SolO/PSP limits per scenario -> calib.json (CPU)
+-    python -I study.py practice                              seeds 24900-24903, 5 data sets each
+-    python -I study.py confirm                               the counted run (needs C25T_CODE.sha256)
+-    python -I study.py summary practice|confirm [rows]       (confirm writes study_confirm_summary.json when complete)
+-GPUs: C25T_GPUS (default 4,5,6,7) x C25T_PER_GPU workers (default 1).  Rows go to rows_<phase>_<codehash>.jsonl and a
+-rerun resumes from them (errored data sets run again)."""
++A copy of ../c25t/study.py whose only substantive change is the integration grid of every fit: G1_NODES
++(45, 61, 45), the grid stage c25tg used for the real fit, in place of gate.integration_grid() (23, 61, 45).
++The design, truths, detection limits (../c25t/calib.json, reused byte-identical), seeds, counts, estimator,
++start grid, summary rule, stop rules and reading rules are those of the counted stage.  DIFF.txt holds the
++full diff against that file.  `calibrate` is refused here: the calibration is reused, not re-run.
++
++    python -I study_g1.py practice                           seeds 24900-24903, 5 data sets each (not reportable)
++    python -I study_g1.py confirm                            the counted run (needs C25TS_CODE.sha256)
++    python -I study_g1.py summary practice|confirm [rows]    (confirm writes study_g1_confirm_summary.json)
++GPUs: C25TS_GPUS (default 1,2,3,4,6,7) x C25TS_PER_GPU workers (default 1).  Rows go to
++rows_g1_<phase>_<codehash>.jsonl and a rerun resumes from them (errored data sets run again)."""
+ from __future__ import annotations
+ 
+ import hashlib
+@@ -22,15 +27,18 @@
+ import numpy as np
+ 
+ HERE = Path(__file__).resolve().parent
+-sys.path.insert(0, str(HERE))
++C25T = HERE.parent / "c25t"
++sys.path.insert(0, str(C25T))
+ ROOT = HERE.parents[1]
+ C25 = HERE.parent / "c25"
+ INV = ROOT.parent / "parker_multisc_inventory"
+-CODE = [HERE / f for f in ("c25t_model.py", "study.py", "real_c25t.py", "test_c25t.py", "calib.json")] + [
++CODE = [HERE / f for f in ("study_g1.py", "C25TS_RULES.md", "DIFF.txt")] + [
++    C25T / f for f in ("c25t_model.py", "study.py", "real_c25t.py", "test_c25t.py", "calib.json")] + [
+     C25 / f for f in ("c25_model.py", "c25_inputs.py", "c25_real_result.json", "data/sep-sc25.csv")] + [
+     HERE.parent / "tail" / "real_tail_result.json", HERE.parent / "tail" / "tail_model.py",
+     HERE.parent / "v2" / "model.py", HERE.parent / "v2" / "gate.py", HERE.parent / "v2" / "real_data.py", HERE.parent / "model.py",
+     ROOT / "rows.npz", ROOT / "ml_venue" / "real_values.npz", INV / "observations.csv", INV / "data" / "serpentine_observers.csv"]
++G1_NODES = (45, 61, 45)  # the one change of this stage (C25TS_RULES.md, "The one change")
+ SCENARIOS = ("E1", "E2", "E3", "E4")
+ S1L, T1 = 0.159, 1.603  # C25 real s1_late estimate; tail real t1 estimate (rounded as in the rules)
+ TRUTH = {"E1": (0.0, 0.0), "E2": (S1L, 0.0), "E3": (0.0, T1), "E4": (S1L, T1)}
+@@ -49,8 +57,9 @@
+ 
+ 
+ def check_rules():
+-    if hashlib.sha256((HERE / "C25T_RULES.md").read_bytes()).hexdigest() != (HERE / "C25T_RULES.sha256").read_text().split()[0]:
+-        raise SystemExit("C25T_RULES.md changed")
++    for folder, name in ((HERE, "C25TS_RULES"), (C25T, "C25T_RULES")):
++        if hashlib.sha256((folder / f"{name}.md").read_bytes()).hexdigest() != (folder / f"{name}.sha256").read_text().split()[0]:
++            raise SystemExit(f"{name}.md changed")
+ 
+ 
+ def truth(name):
+@@ -69,7 +78,7 @@
+     return {"geo": geo, "y": y, "det": det, "limit": data["limit"].numpy(), "added": ci.added_geometry(geo)}
+ 
+ 
+-def calibrate():
++def calibrate():  # refused by this stage (see __main__); kept so the file stays a copy of study.py
+     """Constant SolO and PSP limits per scenario: analytic P(detected | in sample) averaged over the eligible rows of
+     each spacecraft equals the real share (bisection, rough grid, CPU)."""
+     import c25t_model as m
+@@ -96,6 +105,14 @@
+                                                  "eligible-row shares SolO 19/32, PSP 19/26", "limits": out}, indent=2))
+ 
+ 
++def fine_grid():
++    """G1: the resolved integration grid of this stage, built once per worker."""
++    import c25t_model as m
++    if "fine" not in _STATE:
++        _STATE["fine"] = m.gate.even_grid(*G1_NODES)
++    return _STATE["fine"]
++
++
+ _STATE = {}
+ 
+ 
+@@ -112,7 +129,7 @@
+         import c25t_model as m
+         if "geo" not in _STATE:
+             _STATE.update(design())
+-            _STATE["calib"] = json.loads((HERE / "calib.json").read_text())["limits"]
++            _STATE["calib"] = json.loads((C25T / "calib.json").read_text())["limits"]
+         S, dev = _STATE, _STATE["device"]
+         added = S["added"]
+         lim = np.where(added["craft"] == 3, S["calib"][name]["SolO"], S["calib"][name]["PSP"])
+@@ -122,11 +139,11 @@
+         geo, y, det, a, ay, adet, alim = m.drop_eruptions(S["geo"], y, det, a, ay[akeep], adet[akeep], lim[akeep], kept)
+         data = m.build(geo, y, det, a, ay, adet, np.where(adet, np.nan, alim))
+         row = {"scenario": name, "seed": seed, "replicate": rep, "truth_s1_late": TRUTH[name][0], "truth_t1": TRUTH[name][1],
+-               "c25t": m.estimate(data, m.gate.start_grid(), m.gate.integration_grid(), dev),
++               "c25t": m.estimate(data, m.gate.start_grid(), fine_grid(), dev),
+                "added_rows": int(a["event"].size), "added_detected": float(adet.mean()) if adet.size else None,
+                "dropped": int((~kept).sum())}
+         if name in ALSO_C25:
+-            r = m.c25.estimate(data, m.gate.start_grid(), m.gate.integration_grid(), dev)
++            r = m.c25.estimate(data, m.gate.start_grid(), fine_grid(), dev)
+             row["c25"] = {k: r[k] for k in ("s1_late", "se_s1_late", "valid", "converged", "problem_bounds", "alpha")}
+         row.update(seconds=time.time() - start, error=None)
+     except Exception as e:  # recorded; rerun on resume
+@@ -136,14 +153,14 @@
+ 
+ 
+ def store(phase):
+-    return HERE / f"rows_{phase}_{code_hash()[:12]}.jsonl"
++    return HERE / f"rows_g1_{phase}_{code_hash()[:12]}.jsonl"
+ 
+ 
+ def run(phase):
+     check_rules()
+     plan = PRACTICE if phase == "practice" else COUNTED
+-    if phase == "confirm" and (HERE / "C25T_CODE.sha256").read_text().split()[0] != code_hash():
+-        raise SystemExit("code differs from C25T_CODE.sha256")
++    if phase == "confirm" and (HERE / "C25TS_CODE.sha256").read_text().split()[0] != code_hash():
++        raise SystemExit("code differs from C25TS_CODE.sha256")
+     path = store(phase)
+     done = set()
+     if path.exists():
+@@ -153,8 +170,8 @@
+                 done.add((r["scenario"], r["replicate"]))
+     jobs = [(n, plan[n][0], i) for i in range(max(v[1] for v in plan.values())) for n in SCENARIOS
+             if i < plan[n][1] and (n, i) not in done]
+-    gpus = [int(g) for g in os.environ.get("C25T_GPUS", "4,5,6,7").split(",") if g]
+-    per = int(os.environ.get("C25T_PER_GPU", "1"))
++    gpus = [int(g) for g in os.environ.get("C25TS_GPUS", "1,2,3,4,6,7").split(",") if g]
++    per = int(os.environ.get("C25TS_PER_GPU", "1"))
+     ctx = get_context("spawn")
+     queue = ctx.Queue()
+     for g in gpus * per:
+@@ -211,6 +228,7 @@
+ 
+     import c25t_model as m
+     out = {"phase": phase, "code": code_hash(), "store": path.name, "complete": bool(complete),
++           "grid": {"nodes": list(G1_NODES), "coarse_nodes": list(m.gate.NODES), "stage": "c25ts"},
+            "c_s": c_s, "c_t": c_t, "k_s": k_s, "k_t": k_t, "scenarios": {}}
+     for n in SCENARIOS:
+         fs, total = fits(n), len(by[n])
+@@ -267,11 +285,11 @@
+ if __name__ == "__main__":
+     mode = sys.argv[1]
+     if mode == "calibrate":
+-        calibrate()
++        raise SystemExit("C25TS_RULES.md: the detection limits of ../c25t/calib.json are reused, not re-calibrated")
+     elif mode == "summary":
+         res = summary(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+         print(json.dumps(res, indent=1))
+         if sys.argv[2] == "confirm" and res["complete"]:
+-            (HERE / "study_confirm_summary.json").write_text(json.dumps(res, indent=2))
++            (HERE / "study_g1_confirm_summary.json").write_text(json.dumps(res, indent=2))
+     else:
+         run(mode)

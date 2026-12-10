@@ -1,0 +1,13 @@
+a34c7c7885e2cdc44214ba974fa79e4f80bfe0887398159c0bcfacae639634c3
+# locked 2026-11-29 after practice 2 (30/30 valid) and a dry run of real_tail.py on one simulated set
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/tail/tail_model.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/tail/gate_tail.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/tail/scenarios.json
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/tail/test_tail.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/tail/real_tail.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/v2/model.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/v2/gate.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/v2/real_data.py
+#   /home/dmlab/Abinash/parker_gate_transformer/br_censored/model.py
+#   /home/dmlab/Abinash/parker_gate_transformer/rows.npz
+#   /home/dmlab/Abinash/parker_gate_transformer/ml_venue/real_values.npz

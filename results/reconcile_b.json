@@ -1,0 +1,116 @@
+{
+  "rules_sha256": "86d25baac52f207cf3470a2325a0a9422312b6b26a9c938710e2d4886387adfa",
+  "observed_ratio": 0.8169699344535433,
+  "simulator_check": {
+    "mean_abs_diff": 0.004779829607481705,
+    "max_abs_diff": 0.03442186858315943,
+    "passed": true
+  },
+  "fixed_width": {
+    "replicates": 2000,
+    "finite": 2000,
+    "median_ratio": 0.9467759935692577,
+    "range_2_5_97_5": [
+      0.718181206760579,
+      1.232663351321736
+    ],
+    "share_at_or_below_observed": 0.1345,
+    "share_below_1": 0.673,
+    "median_used": 39.0,
+    "median_left_out": 3.0,
+    "median_median_width": 41.82731595417117,
+    "detection_share": 0.698271921182266,
+    "dropped_eruptions_total": 0,
+    "median_ratio_95": [
+      0.9392740353937066,
+      0.9532707753380403
+    ],
+    "observed_percentile": 13.450000000000001,
+    "B1_consistent": true,
+    "B2_biased": false,
+    "verdict": "consistent, not explained: approach B's answer is ordinary scatter around a ratio near 1; its narrowing is not a selection effect of this model"
+  },
+  "truths": {
+    "1.10": {
+      "seed": 21001,
+      "s1": 0.04348092144357889,
+      "replicates": 1000,
+      "finite": 1000,
+      "median_ratio": 0.9824604039159704,
+      "range_2_5_97_5": [
+        0.7203745990433966,
+        1.2733085291608344
+      ],
+      "share_at_or_below_observed": 0.094,
+      "share_below_1": 0.547,
+      "median_used": 41.0,
+      "median_left_out": 3.0,
+      "median_median_width": 42.71658100010575,
+      "detection_share": 0.7003881773399014,
+      "dropped_eruptions_total": 0
+    },
+    "1.24": {
+      "seed": 21002,
+      "s1": 0.09813475347488389,
+      "replicates": 1000,
+      "finite": 1000,
+      "median_ratio": 1.0483203493367608,
+      "range_2_5_97_5": [
+        0.7859430633207062,
+        1.3679689793946102
+      ],
+      "share_at_or_below_observed": 0.041,
+      "share_below_1": 0.363,
+      "median_used": 43.0,
+      "median_left_out": 3.0,
+      "median_median_width": 43.726266808913884,
+      "detection_share": 0.7017152709359606,
+      "dropped_eruptions_total": 0
+    },
+    "1.50": {
+      "seed": 21003,
+      "s1": 0.18497495807854214,
+      "replicates": 1000,
+      "finite": 1000,
+      "median_ratio": 1.1411660164479194,
+      "range_2_5_97_5": [
+        0.8853782508764132,
+        1.490332880057036
+      ],
+      "share_at_or_below_observed": 0.007,
+      "share_below_1": 0.152,
+      "median_used": 46.0,
+      "median_left_out": 4.0,
+      "median_median_width": 45.64050120980674,
+      "detection_share": 0.705152709359606,
+      "dropped_eruptions_total": 0
+    },
+    "2.00": {
+      "seed": 21004,
+      "s1": 0.31621677945252974,
+      "replicates": 1000,
+      "finite": 1000,
+      "median_ratio": 1.2685726407338969,
+      "range_2_5_97_5": [
+        0.9726914218960679,
+        1.6683189138235752
+      ],
+      "share_at_or_below_observed": 0.001,
+      "share_below_1": 0.037,
+      "median_used": 49.0,
+      "median_left_out": 6.0,
+      "median_median_width": 48.57013365451094,
+      "detection_share": 0.7084919741390019,
+      "dropped_eruptions_total": 327
+    }
+  },
+  "A2_beyond_90_gap_only_s1_changed": {
+    "observed": 0.468549484736535,
+    "1.00": 0.3818659896236339,
+    "1.10": 0.4312795861492925,
+    "1.24": 0.4878911935137167,
+    "1.50": 0.5646290221223447,
+    "2.00": 0.6537131732455764
+  },
+  "real_detection_share": 0.6985221674876847
+}
