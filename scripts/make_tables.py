@@ -402,7 +402,9 @@ check("tail s1 position", round(tth["s1"], 10), round(tp["s1"], 10))
 
 tail_r3 = load("tail_real_tail_result.json")["R3_model_T"]
 shape_free = load("robust_ROBUST_RESULT.json")["shape_real"]["p free"]
-c25t_full = load("c25t_c25t_real_result.json")["fits"]["full"]
+# the follow-up row of the audit table must be the fit the paper reports: the resolved-grid refit (c25tg)
+# read against the resolved-grid calibration (c25ts), not the counted coarse-grid fit it replaced
+c25t_full = load("c25ts_C25TS_REREAD.json")["fits"]["full"]
 body = ["\\begin{tabular}{lrrcrcc}", "\\toprule",
         "Analysis & Eruptions & $s_1$ & 95\\% interval & Ratio & 95\\% interval & Declared \\\\", "\\midrule",
         "\\multicolumn{7}{l}{\\emph{Primary and counted checks (rules fixed before any intensity was read)}} \\\\",
@@ -1520,6 +1522,52 @@ if (RES / "tmg_TMG_RESULT.json").exists():
     M("TmgGain", fx(tg_["optimum_gain_over_stored_on_G1"], 4), SRC_TMG + " (how much a resolved-grid refit beats the stored theta)")
     M("TmgRatio", fx(tg_["core_ratio_G1"]), SRC_TMG + " (model T core ratio on the resolved grid)")
     M("TmgBar", "0.0048", "results/tmg_TMG_RULES.md (a tenth of model T's own standard error)")
+
+# the profile-shape variants of the robust stage, which Section 5.4 used to quote by hand
+_rs = load("robust_ROBUST_RESULT.json")["shape_real"]
+SRC_RS = "results/robust_ROBUST_RESULT.json (shape_real)"
+M("RobShapePLo", fx(_rs["p free"]["p_95"][0]), SRC_RS + " (p, 95% low)")
+M("RobShapePHi", fx(_rs["p free"]["p_95"][1]), SRC_RS + " (p, 95% high)")
+M("RobExpR", fx(_rs["p fixed 1"]["ratio"]), SRC_RS + " (exponential profile, ratio)")
+M("RobExpRLo", fx(_rs["p fixed 1"]["ratio_95"][0]), SRC_RS + " (exponential, 95% low)")
+M("RobExpRHi", fx(_rs["p fixed 1"]["ratio_95"][1]), SRC_RS + " (exponential, 95% high)")
+M("RobFlatR", fx(_rs["p fixed 4"]["ratio"]), SRC_RS + " (flat-topped profile, ratio)")
+M("RobFlatRLo", fx(_rs["p fixed 4"]["ratio_95"][0]), SRC_RS + " (flat-topped, 95% low)")
+M("RobFlatRHi", fx(_rs["p fixed 4"]["ratio_95"][1]), SRC_RS + " (flat-topped, 95% high)")
+M("RobFlatLoss", integer(round(_rs["p fixed 4"]["loss"] - _rs["p free"]["loss"])), SRC_RS + " (flat-topped loss minus the free-shape loss)")
+
+# the new-data confirmation attempt's power check (br_censored/c25x), quoted in the discussion
+if (RES / "c25x_power.json").exists():
+    _cx = load("c25x_power.json")
+    M("CxPower", pct(_cx["power_at_c"]), "results/c25x_power.json (power at the registered critical value)")
+    M("CxSize", pct(_cx["size_at_1.96"], 2), "results/c25x_power.json (size at 1.96)")
+    M("CxErupt", integer(_cx["eruptions"]), "results/c25x_power.json (qualifying new eruptions)")
+
+# the registered half-angle split of the cone stage (H1-H4 and the one registered contrast)
+if (RES / "cone_CONE_RESULT.json").exists():
+    _cn = load("cone_CONE_RESULT.json")
+    _h = {f["variant"]: f for f in _cn["fits"] if f["variant"] in ("H1", "H2", "H3", "H4")}
+    _c = _cn["reading"]["half_angle_contrast"]
+    SRC_HA = "results/cone_CONE_RESULT.json (half-angle split H1-H4 and the registered contrast)"
+    M("CnHaNarrowN", integer(_h["H2"]["eruptions"]), SRC_HA)
+    M("CnHaWideN", integer(_h["H4"]["eruptions"]), SRC_HA)
+    M("CnHaNarrowS", fx(_h["H2"]["s1"], 3, True), SRC_HA)
+    M("CnHaWideS", fx(_h["H4"]["s1"], 3, True), SRC_HA)
+    M("CnHaNarrowR", fx(_h["H2"]["ratio"]), SRC_HA)
+    M("CnHaNarrowRLo", fx(_h["H2"]["ratio_95"][0]), SRC_HA)
+    M("CnHaNarrowRHi", fx(_h["H2"]["ratio_95"][1]), SRC_HA)
+    M("CnHaWideR", fx(_h["H4"]["ratio"]), SRC_HA)
+    M("CnHaWideRLo", fx(_h["H4"]["ratio_95"][0]), SRC_HA)
+    M("CnHaWideRHi", fx(_h["H4"]["ratio_95"][1]), SRC_HA)
+    M("CnHaNarrowRCat", fx(_h["H1"]["ratio"]), SRC_HA)
+    M("CnHaWideRCat", fx(_h["H3"]["ratio"]), SRC_HA)
+    M("CnHaDelta", fx(_c["wide_minus_narrow_s1"], 3, True), SRC_HA)
+    M("CnHaSe", fx(_c["se"], 3), SRC_HA)
+    M("CnHaZ", fx(_c["z"], 2), SRC_HA)
+    M("CnHaMin", fx(_c["min_detectable_delta_80pct"], 2), SRC_HA)
+    M("CnHaWidthNarrow", fx(_h["H2"]["width_mean_speed_deg"], 1), SRC_HA)
+    M("CnHaWidthWide", fx(_h["H4"]["width_mean_speed_deg"], 1), SRC_HA)
+    M("CnHaWidthDiff", fx(_c["width_wide_minus_narrow_deg"], 1), SRC_HA)
 
 # ================================================================================ 15. cone-model speeds (br_censored/cone), 2026-12-04
 SRC_C, SRC_CM = "results/cone_CONE_RESULT.json", "results/cone_match.json"

@@ -1,10 +1,16 @@
-# Fast-_Cme-_Particle
+]633;E;printf '# Fast-_Cme-_Particle\\n\\nAnalysis code, pre-registered rules and results for the paper "Stronger Events\\nAre Seen Farther: Detection Sensitivity and the Apparent Widening of Solar\\nEnergetic Particle Events".\\n\\nArchived release: https://doi.org/10.5281/zenodo.25101506 (version 2)\\nAll versions: https://doi.org/10.5281/zenodo.25063435\\n\\n';206105ec-c90d-4d60-8c4a-b67027114915]633;C# Fast-_Cme-_Particle
 
-Analysis code, pre-registered rules and results for the paper "Detection Sensitivity
-Accounts for the Apparent Width-Speed Relation of Solar Energetic Particle Events".
-Archived release: https://doi.org/10.5281/zenodo.25063436
+Analysis code, pre-registered rules and results for the paper "Stronger Events
+Are Seen Farther: Detection Sensitivity and the Apparent Widening of Solar
+Energetic Particle Events".
+
+Archived release: https://doi.org/10.5281/zenodo.25101506 (version 2)
+All versions: https://doi.org/10.5281/zenodo.25063435
 
 # Deposit: detection sensitivity accounts for the apparent widening of SEP events with faster CMEs
+
+The analysis behind "Stronger Events Are Seen Farther: Detection Sensitivity and the Apparent
+Widening of Solar Energetic Particle Events" (Pant, Hosseinzadeh, Filali Boubrahimi and Hamdi).
 
 Everything needed to check or rerun the analysis behind the manuscript. Each stage of the analysis was
 governed by a rule document that was written and hashed before the stage ran; those documents, their
@@ -37,3 +43,16 @@ paper and are not redistributed here.
 table the paper prints, from `results/` alone; the output matches the published version byte for byte.
 Every number printed in the paper is generated from the files in `results/`, each of which carries the
 results file it came from as a comment. That file is the index from a printed number back to its source.
+
+## Licence
+
+Everything here is released under the Creative Commons Attribution 4.0 International licence; the full text is in LICENSE. Cite the archive as the paper's data availability statement does: https://doi.org/10.5281/zenodo.25063436
+
+## Versions
+
+- **Version 2 (2026-12-11).** `scripts/make_tables.py` now reads `results/c25ts_C25TS_REREAD.json` for the
+  follow-up row of the audit table, the resolved-grid refit the paper reports, instead of the superseded
+  coarse-grid fit in `results/c25t_c25t_real_result.json`. Version 1 regenerated that one row as a ratio of
+  0.93 (0.54 to 1.61) where the paper prints 1.01 (0.57 to 1.77); every other table was already identical.
+  No result file, rule document, input or hash changed between the two versions.
+- **Version 1 (2026-12-10).** First published archive, doi:10.5281/zenodo.25063436.
